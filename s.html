@@ -181,32 +181,26 @@
       const TMDB_API_KEY = "15d2ea6d0dc1d476efbca3eba2b9bbfb";
       const BASE_VTT_ROOT = "https://flobr1.github.io/1/Seriale";
 
-      // Serverele standard numerotate (&n=1, &n=2, ...) in ordinea implicita din aplicatie
-      // idType: "any" ({id}), "tmdb" (strict numeric TMDb), "imdb" (strict tt...)
+      // Cele 18 servere din LINKURI_SERIALE_SPECIALE (app.pyw) in exact aceeasi ordine (n = 1..18)
       const SERVERS = [
-        { n: 1,  key: "vidsrc.sh",     idType: "any",  tpl: "https://vidsrc.sh/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 2,  key: "vidsrc2.ru",    idType: "any",  tpl: "https://vidsrc2.ru/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 3,  key: "vidsrc.ir",     idType: "any",  tpl: "https://vidsrc.ir/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 4,  key: "vidsrc.party",  idType: "any",  tpl: "https://to.vidsrc.party/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 5,  key: "vsembed",       idType: "any",  tpl: "https://vsembed.ru/embed/tv?imdb={id}&season={s}&episode={e}&sub_url={VTT}" },
-        { n: 6,  key: "vidlink",       idType: "tmdb", tpl: "https://vidlink.pro/tv/{tmdb}/{s}/{e}?sub_file={VTT}&sub_label=Romana" },
-        { n: 7,  key: "yapgrid",       idType: "tmdb", tpl: "https://yapgrid.com/embed/tv/{tmdb}/{s}/{e}?sub_url={VTT}" },
-        { n: 8,  key: "vidking",       idType: "tmdb", tpl: "https://www.vidking.net/embed/tv/{tmdb}/{s}/{e}?sub_url={VTT}" },
-        { n: 9,  key: "vidcore",       idType: "tmdb", tpl: "https://vidcore.io/tv/{tmdb}/{s}/{e}?sub_url={VTT}" },
-        { n: 10, key: "vidrock",       idType: "tmdb", tpl: "https://vidrock.net/tv/{tmdb}/{s}/{e}?sub_url={VTT}" },
-        { n: 11, key: "vidstorm",      idType: "tmdb", tpl: "https://vidstorm.ru/embed/tv/{tmdb}/{s}/{e}?sub_url={VTT}" },
-        { n: 12, key: "peachify",      idType: "tmdb", tpl: "https://peachify.top/embed/tv/{tmdb}/{s}/{e}?sub_url={VTT}" },
-        { n: 13, key: "videasy",       idType: "tmdb", tpl: "https://player.videasy.net/tv/{tmdb}/{s}/{e}?sub_url={VTT}" },
-        { n: 14, key: "vidzee",        idType: "tmdb", tpl: "https://player.vidzee.wtf/embed/tv/{tmdb}/{s}/{e}?sub_url={VTT}" },
-        { n: 15, key: "vidmario",      idType: "tmdb", tpl: "https://vidmario.com/embed/tv/{tmdb}/{s}/{e}?sub_url={VTT}" },
-        { n: 16, key: "zxcstream",     idType: "tmdb", tpl: "https://zxcstream.xyz/player/tv/{tmdb}/{s}/{e}?sub_url={VTT}" },
-        { n: 17, key: "vidrift",       idType: "tmdb", tpl: "https://vidrift.com/embed/tv/{tmdb}/{s}/{e}?sub_url={VTT}" },
-        { n: 18, key: "cinesrc",       idType: "tmdb", tpl: "https://cinesrc.st/embed/tv/{tmdb}/{s}/{e}?sub_url={VTT}" },
-        { n: 19, key: "nxsha",         idType: "tmdb", tpl: "https://nxsha.com/embed/tv/{tmdb}/{s}/{e}?sub_url={VTT}" },
-        { n: 20, key: "vidup",         idType: "any",  tpl: "https://vidup.to/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 21, key: "vidlux",        idType: "any",  tpl: "https://vidlux.io/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 22, key: "nextgen",       idType: "any",  tpl: "https://nextgen.stream/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 23, key: "embedbandit",   idType: "imdb", tpl: "https://embedbandit.com/embed/tv?imdb={imdb}&s={s}&e={e}&sub_url={VTT}" }
+        { n: 1,  key: "vidsrc.sh",    idType: "any",  tpl: "https://vidsrc.sh/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
+        { n: 2,  key: "vidsrc2.ru",   idType: "any",  tpl: "https://vidsrc2.ru/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
+        { n: 3,  key: "vidsrc.ir",    idType: "any",  tpl: "https://vidsrc.ir/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
+        { n: 4,  key: "vsembed.ru",   idType: "any",  tpl: "https://vsembed.ru/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
+        { n: 5,  key: "vidsrc.me",    idType: "any",  tpl: "https://vidsrc.me/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
+        { n: 6,  key: "vsembed.su",   idType: "any",  tpl: "https://vsembed.su/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
+        { n: 7,  key: "hnembed.cc",   idType: "any",  tpl: "https://hnembed.cc/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
+        { n: 8,  key: "vaplayer.ru",  idType: "any",  tpl: "https://vaplayer.ru/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
+        { n: 9,  key: "vidsrc.bz",    idType: "any",  tpl: "https://vidsrc.bz/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
+        { n: 10, key: "vidsrc.gd",    idType: "any",  tpl: "https://vidsrc.gd/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
+        { n: 11, key: "vidsrc.party", idType: "any",  tpl: "https://to.vidsrc.party/embed/tv/{id}/{s}/{e}?nextbutton=false&autonext=false&sub_file={VTT}" },
+        { n: 12, key: "yapgrid",      idType: "tmdb", tpl: "https://yapgrid.com/embed/tv/{tmdb}/{s}/{e}?sub_url={VTT}" },
+        { n: 13, key: "vidup",        idType: "any",  tpl: "https://vidup.to/tv/{id}/{s}/{e}?sub_url={VTT}" },
+        { n: 14, key: "vidlux",       idType: "any",  tpl: "https://vidlux.xyz/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
+        { n: 15, key: "vidlink",      idType: "tmdb", tpl: "https://vidlink.pro/tv/{tmdb}/{s}/{e}?nextbutton=false&sub_file={VTT}" },
+        { n: 16, key: "embedbandit",  idType: "any",  tpl: "https://embedbandit.com/embed/tv/{id}/{s}/{e}?autonext=false&sub_url={VTT}" },
+        { n: 17, key: "nextgen",      idType: "any",  tpl: "https://nextgencloudfabric.com/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
+        { n: 18, key: "vidsrc.party.tmdb", idType: "tmdb", tpl: "https://to.vidsrc.party/embed/tv/{tmdb}/{s}/{e}?nextbutton=false&resume=true&sub_file={VTT}" }
       ];
 
       const params = new URLSearchParams(window.location.search);
@@ -221,7 +215,7 @@
 
       let resolvedImdb = rawId.startsWith("tt") ? rawId : "";
       let resolvedTmdb = (!rawId.startsWith("tt") && /^\d+$/.test(rawId)) ? rawId : "";
-      let seasonsMap = { 1: 24 }; // fallback pana la raspunsul TMDb
+      let seasonsMap = { 1: 24 };
 
       function pad2(num) {
         return String(num).padStart(2, "0");
@@ -384,7 +378,6 @@
         updatePlayer();
       }
 
-      // Pornire initiala rapida + sincronizare completa TMDb
       populateSeasons(seasonsMap);
       populateEpisodes(1);
       if (resolvedTmdb || resolveTemplate().idType !== "tmdb") {
