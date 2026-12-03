@@ -25,7 +25,6 @@
       border: none;
       background: #000;
     }
-    /* Zona discreta din stanga-sus (identica cu stilul playerului) */
     #controls {
       position: fixed;
       top: 14px;
@@ -95,15 +94,13 @@
     (function () {
       const params = new URLSearchParams(window.location.search);
 
-      // Parametri din link
-      const imdbId = (params.get("id") || "").trim();
+      const rawId = (params.get("id") || "").trim();
       let season = Math.max(1, parseInt(params.get("s") || "1", 10));
       let episode = Math.max(1, parseInt(params.get("e") || "1", 10));
       const server = (params.get("srv") || "vidlink").toLowerCase();
       const maxSeasons = Math.max(season, parseInt(params.get("maxS") || "30", 10));
       const maxEpisodes = Math.max(episode, parseInt(params.get("maxE") || "50", 10));
 
-      // Baza de subtitrari din repository-ul tau
       const SUB_BASE = "https://flobr1.github.io/1/Seriale";
 
       const seasonSelect = document.getElementById("seasonSelect");
@@ -115,7 +112,6 @@
         return String(num).padStart(2, "0");
       }
 
-      // Populeaza S01..Sxx si E01..Exx
       for (let s = 1; s <= maxSeasons; s++) {
         const opt = document.createElement("option");
         opt.value = s;
@@ -133,34 +129,39 @@
       }
 
       function buildEmbedUrl(id, s, e, srv) {
+        const isImdb = /^tt\d+$/i.test(id);
+        const cleanId = id.replace(/^tmdb[-_]?/i, "");
         const vttUrl = `${SUB_BASE}/${encodeURIComponent(id)}/S${pad2(s)}E${pad2(e)}.vtt`;
         const encVtt = encodeURIComponent(vttUrl);
 
         switch (srv) {
           case "vidsrc":
           case "vidsrcxyz":
-            return `https://vidsrc.xyz/embed/tv?imdb=${encodeURIComponent(id)}&season=${s}&episode=${e}&ds_lang=ro&sub_url=${encVtt}&autonext=0`;
+            return isImdb
+              ? `https://vidsrc.xyz/embed/tv?imdb=${encodeURIComponent(cleanId)}&season=${s}&episode=${e}&ds_lang=ro&sub_url=${encVtt}&autonext=0`
+              : `https://vidsrc.xyz/embed/tv?tmdb=${encodeURIComponent(cleanId)}&season=${s}&episode=${e}&ds_lang=ro&sub_url=${encVtt}&autonext=0`;
           case "vidsrccc":
-            return `https://vidsrc.cc/v2/embed/tv/${encodeURIComponent(id)}/${s}/${e}?autoPlay=true&sub_file=${encVtt}&sub_label=Romana`;
+            return `https://vidsrc.cc/v2/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?autoPlay=true&sub_file=${encVtt}&sub_label=Romana`;
           case "vidup":
-            return `https://vidup.to/tv/${encodeURIComponent(id)}/${s}/${e}?autoPlay=true&nextbutton=false&episodeSelector=false&sub_file=${encVtt}&sub_label=Romana`;
+            return `https://vidup.to/tv/${encodeURIComponent(cleanId)}/${s}/${e}?autoPlay=true&nextbutton=false&episodeSelector=false&sub_file=${encVtt}&sub_label=Romana`;
           case "multiembed":
           case "superembed":
-            return `https://multiembed.mov/?video_id=${encodeURIComponent(id)}&s=${s}&e=${e}&sub_url=${encVtt}&sub_label=Romana`;
+            return isImdb
+              ? `https://multiembed.mov/?video_id=${encodeURIComponent(cleanId)}&s=${s}&e=${e}&sub_url=${encVtt}&sub_label=Romana`
+              : `https://multiembed.mov/?video_id=${encodeURIComponent(cleanId)}&tmdb=1&s=${s}&e=${e}&sub_url=${encVtt}&sub_label=Romana`;
           case "vidlink":
           default:
-            return `https://vidlink.pro/tv/${encodeURIComponent(id)}/${s}/${e}?autoplay=true&title=false&poster=false&nextbutton=false&episodeSelector=false&sub_file=${encVtt}&sub_label=Romana`;
+            return `https://vidlink.pro/tv/${encodeURIComponent(cleanId)}/${s}/${e}?autoplay=true&title=false&poster=false&nextbutton=false&episodeSelector=false&sub_file=${encVtt}&sub_label=Romana`;
         }
       }
 
       function loadEpisode() {
-        if (!imdbId) return;
+        if (!rawId) return;
         season = parseInt(seasonSelect.value, 10);
         episode = parseInt(episodeSelect.value, 10);
 
-        player.src = buildEmbedUrl(imdbId, season, episode, server);
+        player.src = buildEmbedUrl(rawId, season, episode, server);
 
-        // Actualizeaza discret URL-ul ca la refresh sa ramana pe episodul curent
         const newUrl = new URL(window.location.href);
         newUrl.searchParams.set("s", season);
         newUrl.searchParams.set("e", episode);
@@ -171,7 +172,6 @@
       seasonSelect.addEventListener("change", loadEpisode);
       episodeSelect.addEventListener("change", loadEpisode);
 
-      // Estompeaza discret casetele dupa 4 secunde ca sa nu deranjeze filmul
       let fadeTimer;
       function resetFade() {
         controls.classList.remove("hidden");
@@ -185,7 +185,6 @@
       controls.addEventListener("touchstart", resetFade, { passive: true });
       resetFade();
 
-      // Porneste primul episod cerut
       loadEpisode();
     })();
   </script>
