@@ -2,388 +2,398 @@
 <html lang="ro">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
-  <title>Filmoteca - Player Seriale</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Filmoteca - Vizionare Serial</title>
   <style>
     * {
       box-sizing: border-box;
       margin: 0;
       padding: 0;
     }
-
     html, body {
       width: 100%;
       height: 100%;
       background: #000;
-      color: #fff;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
       overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
     }
-
-    #player-frame {
+    #player {
       position: fixed;
       inset: 0;
-      width: 100vw;
-      height: 100vh;
+      width: 100%;
+      height: 100%;
       border: none;
       background: #000;
-      z-index: 1;
     }
-
-    /* Bara plutitoare Filmoteca - ancorata sus, lasa centrul 100% liber pentru Play */
-    #filmoteca-bar {
+    /* Bara persistenta si bine vizibila din stanga-sus (nu dispare niciodata) */
+    #controls {
       position: fixed;
-      top: clamp(6px, 1.4vh, 14px);
-      left: clamp(8px, 1.5vw, 18px);
-      z-index: 9999;
+      top: 14px;
+      left: 16px;
+      z-index: 2147483647;
       display: flex;
       flex-direction: column;
-      gap: clamp(6px, 1vh, 9px);
-      width: min(94vw, clamp(280px, 34vw, 430px));
-      padding: clamp(8px, 1.2vh, 11px) clamp(10px, 1.4vw, 14px);
-      background: rgba(18, 19, 24, 0.92);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      border-radius: 12px;
-      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.65);
-      transition: all 0.2s ease;
-    }
-
-    .bar-title {
-      font-size: clamp(12px, 1.25vw, 15px);
-      font-weight: 700;
-      line-height: 1.25;
-      color: #ffffff;
-      text-align: center;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      letter-spacing: 0.2px;
-    }
-
-    .selectors-row {
-      display: flex;
-      flex-direction: row;
-      align-items: center;
       gap: 8px;
-      width: 100%;
+      background: rgba(12, 12, 20, 0.90);
+      border: 1.5px solid rgba(255, 255, 255, 0.28);
+      padding: 10px 14px;
+      border-radius: 10px;
+      box-shadow: 0 6px 24px rgba(0, 0, 0, 0.78);
+      backdrop-filter: blur(6px);
+      max-width: calc(100vw - 32px);
     }
-
-    .select-wrap {
-      flex: 1 1 50%;
-      min-width: 0;
-      position: relative;
+    #brandLabel {
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 800;
+      letter-spacing: 0.2px;
+      line-height: 1.25;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95);
+      white-space: nowrap;
     }
-
+    #selectorsRow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
     select {
-      width: 100%;
       appearance: none;
       -webkit-appearance: none;
-      background: #1d2029;
-      color: #fff;
-      border: 1px solid rgba(255, 255, 255, 0.24);
-      border-radius: 8px;
-      padding: clamp(6px, 0.9vh, 9px) 26px clamp(6px, 0.9vh, 9px) 10px;
-      font-size: clamp(12px, 1.15vw, 14px);
-      font-weight: 600;
+      min-width: 138px;
+      height: 42px;
+      background: #1b1b29;
+      color: #ffffff;
+      border: 1.5px solid rgba(255, 255, 255, 0.42);
+      border-radius: 7px;
+      padding: 0 34px 0 14px;
+      font-size: 16px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
       cursor: pointer;
       outline: none;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-      transition: border-color 0.15s ease, background 0.15s ease;
+      background-image: url("data:image/svg+xml;utf8,<svg fill='white' height='14' viewBox='0 0 24 24' width='14' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+      background-repeat: no-repeat;
+      background-position: right 10px center;
     }
-
-    select:hover, select:focus {
+    select:hover,
+    select:focus {
       border-color: #ff3b3b;
-      background: #252936;
+      background-color: #26263a;
     }
-
-    .select-wrap::after {
-      content: "▾";
-      position: absolute;
-      right: 9px;
-      top: 50%;
-      transform: translateY(-50%);
-      font-size: 12px;
-      color: #d0d4dc;
-      pointer-events: none;
+    select option {
+      background: #14141f;
+      color: #ffffff;
+      font-size: 15px;
+      font-weight: 600;
     }
-
-    /* Mod compact automat in ferestre mici / iframe-uri scunde (ex. preview HTML) */
-    @media (max-height: 430px), (max-width: 480px) {
-      #filmoteca-bar {
-        top: 5px;
-        left: 50%;
-        transform: translateX(-50%);
-        width: calc(100vw - 12px);
-        max-width: 560px;
-        flex-direction: row;
-        align-items: center;
-        justify-content: space-between;
+    @media (max-width: 520px) {
+      #controls {
+        top: 10px;
+        left: 10px;
+        padding: 8px 10px;
         gap: 6px;
-        padding: 5px 8px;
-        border-radius: 9px;
       }
-
-      .bar-title {
-        font-size: 11.5px;
-        flex: 0 1 auto;
-        text-align: left;
+      #brandLabel {
+        font-size: 13px;
+        white-space: normal;
       }
-
-      .selectors-row {
-        flex: 1 1 auto;
-        width: auto;
-        gap: 5px;
-      }
-
       select {
-        padding: 4px 20px 4px 7px;
-        font-size: 11.5px;
-        border-radius: 6px;
-      }
-
-      .select-wrap::after {
-        right: 6px;
-        font-size: 10px;
-      }
-    }
-
-    @media (max-height: 320px) {
-      .bar-title .extra-text {
-        display: none;
+        min-width: 122px;
+        height: 38px;
+        font-size: 15px;
+        padding: 0 28px 0 10px;
       }
     }
   </style>
 </head>
 <body>
-  <div id="filmoteca-bar">
-    <div class="bar-title">💥🔴💥 Filmoteca 💥🔴💥 <span class="extra-text">aplică subtitrarea automat</span></div>
-    <div class="selectors-row">
-      <div class="select-wrap">
-        <select id="season-select" aria-label="Alege Sezon">
-          <option value="1">Alege Sezon 1</option>
-        </select>
-      </div>
-      <div class="select-wrap">
-        <select id="episode-select" aria-label="Alege Episod">
-          <option value="1">Alege Episod 1</option>
-        </select>
-      </div>
+
+  <div id="controls">
+    <div id="brandLabel">💥🔴💥 Filmoteca 💥🔴💥 aplică subtitrarea automat</div>
+    <div id="selectorsRow">
+      <select id="seasonSelect" aria-label="Sezon"></select>
+      <select id="episodeSelect" aria-label="Episod"></select>
     </div>
   </div>
 
-  <iframe id="player-frame" allowfullscreen allow="autoplay; fullscreen; encrypted-media; picture-in-picture"></iframe>
+  <iframe
+    id="player"
+    allowfullscreen
+    webkitallowfullscreen
+    mozallowfullscreen
+    allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+    referrerpolicy="origin">
+  </iframe>
 
   <script>
     (function () {
-      const TMDB_API_KEY = "15d2ea6d0dc1d476efbca3eba2b9bbfb";
-      const BASE_VTT_ROOT = "https://flobr1.github.io/1/Seriale";
-
-      // Cele 18 servere din LINKURI_SERIALE_SPECIALE (app.pyw) in exact aceeasi ordine (n = 1..18)
-      const SERVERS = [
-        { n: 1,  key: "vidsrc.sh",    idType: "any",  tpl: "https://vidsrc.sh/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 2,  key: "vidsrc2.ru",   idType: "any",  tpl: "https://vidsrc2.ru/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 3,  key: "vidsrc.ir",    idType: "any",  tpl: "https://vidsrc.ir/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 4,  key: "vsembed.ru",   idType: "any",  tpl: "https://vsembed.ru/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 5,  key: "vidsrc.me",    idType: "any",  tpl: "https://vidsrc.me/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 6,  key: "vsembed.su",   idType: "any",  tpl: "https://vsembed.su/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 7,  key: "hnembed.cc",   idType: "any",  tpl: "https://hnembed.cc/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 8,  key: "vaplayer.ru",  idType: "any",  tpl: "https://vaplayer.ru/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 9,  key: "vidsrc.bz",    idType: "any",  tpl: "https://vidsrc.bz/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 10, key: "vidsrc.gd",    idType: "any",  tpl: "https://vidsrc.gd/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 11, key: "vidsrc.party", idType: "any",  tpl: "https://to.vidsrc.party/embed/tv/{id}/{s}/{e}?nextbutton=false&autonext=false&sub_file={VTT}" },
-        { n: 12, key: "yapgrid",      idType: "tmdb", tpl: "https://yapgrid.com/embed/tv/{tmdb}/{s}/{e}?sub_url={VTT}" },
-        { n: 13, key: "vidup",        idType: "any",  tpl: "https://vidup.to/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 14, key: "vidlux",       idType: "any",  tpl: "https://vidlux.xyz/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 15, key: "vidlink",      idType: "tmdb", tpl: "https://vidlink.pro/tv/{tmdb}/{s}/{e}?nextbutton=false&sub_file={VTT}" },
-        { n: 16, key: "embedbandit",  idType: "any",  tpl: "https://embedbandit.com/embed/tv/{id}/{s}/{e}?autonext=false&sub_url={VTT}" },
-        { n: 17, key: "nextgen",      idType: "any",  tpl: "https://nextgencloudfabric.com/embed/tv/{id}/{s}/{e}?sub_url={VTT}" },
-        { n: 18, key: "vidsrc.party.tmdb", idType: "tmdb", tpl: "https://to.vidsrc.party/embed/tv/{tmdb}/{s}/{e}?nextbutton=false&resume=true&sub_file={VTT}" }
-      ];
-
       const params = new URLSearchParams(window.location.search);
+
       const rawId = (params.get("id") || "").trim();
-      const nParam = parseInt(params.get("n") || "0", 10);
-      const srvParam = (params.get("srv") || "").trim().toLowerCase();
-      const customTpl = (params.get("u") || "").trim();
+      const rawImdb = (params.get("imdb") || "").trim();
+      const rawTmdb = (params.get("tmdb") || "").trim();
+      let season = Math.max(1, parseInt(params.get("s") || "1", 10) || 1);
+      let episode = Math.max(1, parseInt(params.get("e") || "1", 10) || 1);
+      const server = (params.get("srv") || "vidlink").toLowerCase();
+      const rawTpl = (params.get("tpl") || "").trim();
 
-      const seasonSelect = document.getElementById("season-select");
-      const episodeSelect = document.getElementById("episode-select");
-      const playerFrame = document.getElementById("player-frame");
+      // Date exacte per sezon din link: ep=8,10,6 (Sezon 1 = 8 ep, Sezon 2 = 10 ep, Sezon 3 = 6 ep)
+      const epParam = (params.get("ep") || "").trim();
+      let seasonEpisodes = [];
+      if (epParam) {
+        seasonEpisodes = epParam
+          .split(",")
+          .map(x => parseInt(x.trim(), 10))
+          .filter(n => Number.isFinite(n) && n > 0);
+      }
 
-      let resolvedImdb = rawId.startsWith("tt") ? rawId : "";
-      let resolvedTmdb = (!rawId.startsWith("tt") && /^\d+$/.test(rawId)) ? rawId : "";
-      let seasonsMap = { 1: 24 };
+      const fallbackMaxS = Math.max(season, parseInt(params.get("maxS") || "1", 10) || 1);
+      const fallbackMaxE = Math.max(episode, parseInt(params.get("maxE") || "1", 10) || 1);
+
+      const totalSeasons = seasonEpisodes.length > 0
+        ? Math.max(season, seasonEpisodes.length)
+        : fallbackMaxS;
+
+      const SUB_BASE = "https://flobr1.github.io/1/Seriale";
+
+      const seasonSelect = document.getElementById("seasonSelect");
+      const episodeSelect = document.getElementById("episodeSelect");
+      const player = document.getElementById("player");
 
       function pad2(num) {
         return String(num).padStart(2, "0");
       }
 
-      function getVttUrl(season, episode) {
-        const folderId = rawId || resolvedImdb || resolvedTmdb;
-        return `${BASE_VTT_ROOT}/${encodeURIComponent(folderId)}/S${pad2(season)}E${pad2(episode)}.vtt`;
+      function getEpisodesCountForSeason(s) {
+        if (seasonEpisodes.length > 0) {
+          const base = seasonEpisodes[s - 1] || seasonEpisodes[seasonEpisodes.length - 1] || 1;
+          return s === season ? Math.max(base, episode) : base;
+        }
+        return s === season ? Math.max(fallbackMaxE, episode) : fallbackMaxE;
       }
 
-      function resolveTemplate() {
-        if (customTpl) {
-          let idType = "any";
-          if (customTpl.includes("{tmdb}")) idType = "tmdb";
-          else if (customTpl.includes("{imdb}")) idType = "imdb";
-          return { tpl: customTpl, idType };
-        }
-        if (nParam > 0) {
-          const foundByN = SERVERS.find(s => s.n === nParam);
-          if (foundByN) return foundByN;
-        }
-        if (srvParam) {
-          const foundByKey = SERVERS.find(s =>
-            s.key === srvParam ||
-            s.key.includes(srvParam) ||
-            srvParam.includes(s.key)
-          );
-          if (foundByKey) return foundByKey;
-        }
-        return SERVERS[0];
-      }
-
-      function buildPlayerUrl(season, episode) {
-        const srv = resolveTemplate();
-        const vttRaw = getVttUrl(season, episode);
-        const vttEnc = encodeURIComponent(vttRaw);
-
-        const bestAnyId = rawId || resolvedImdb || resolvedTmdb;
-        const bestTmdbId = resolvedTmdb || bestAnyId;
-        const bestImdbId = resolvedImdb || bestAnyId;
-
-        let finalUrl = srv.tpl;
-        finalUrl = finalUrl.replace(/\{tmdb\}/gi, bestTmdbId);
-        finalUrl = finalUrl.replace(/\{imdb\}/gi, bestImdbId);
-        finalUrl = finalUrl.replace(/\{id\}/gi, srv.idType === "tmdb" ? bestTmdbId : (srv.idType === "imdb" ? bestImdbId : bestAnyId));
-        finalUrl = finalUrl.replace(/\{S\}/g, pad2(season));
-        finalUrl = finalUrl.replace(/\{s\}/g, String(season));
-        finalUrl = finalUrl.replace(/\{E\}/g, pad2(episode));
-        finalUrl = finalUrl.replace(/\{e\}/g, String(episode));
-        finalUrl = finalUrl.replace(/\{VTT\}/g, vttEnc);
-        finalUrl = finalUrl.replace(/\{vtt\}/g, vttRaw);
-        finalUrl = finalUrl.replace(/xx\.vtt/gi, vttEnc);
-
-        return finalUrl;
-      }
-
-      function populateSeasons(map) {
-        const currentS = parseInt(seasonSelect.value || "1", 10);
-        const seasonNums = Object.keys(map).map(Number).sort((a, b) => a - b);
+      function populateSeasons() {
         seasonSelect.innerHTML = "";
-        seasonNums.forEach(sNum => {
+        for (let s = 1; s <= totalSeasons; s++) {
           const opt = document.createElement("option");
-          opt.value = String(sNum);
-          opt.textContent = `Alege Sezon ${sNum}`;
+          opt.value = String(s);
+          opt.textContent = "Sezon " + s;
+          if (s === season) opt.selected = true;
           seasonSelect.appendChild(opt);
-        });
-        if (seasonNums.includes(currentS)) {
-          seasonSelect.value = String(currentS);
         }
       }
 
-      function populateEpisodes(seasonNum) {
-        const count = seasonsMap[seasonNum] || 20;
-        const currentE = parseInt(episodeSelect.value || "1", 10);
+      function populateEpisodes(keepCurrent) {
+        const count = getEpisodesCountForSeason(season);
+        if (!keepCurrent || episode > count) {
+          episode = keepCurrent ? Math.min(episode, count) : 1;
+        }
         episodeSelect.innerHTML = "";
         for (let e = 1; e <= count; e++) {
           const opt = document.createElement("option");
           opt.value = String(e);
-          opt.textContent = `Alege Episod ${e}`;
+          opt.textContent = "Episod " + e;
+          if (e === episode) opt.selected = true;
           episodeSelect.appendChild(opt);
         }
-        if (currentE >= 1 && currentE <= count) {
-          episodeSelect.value = String(currentE);
-        } else {
-          episodeSelect.value = "1";
-        }
       }
 
-      function updatePlayer() {
-        const s = parseInt(seasonSelect.value || "1", 10);
-        const e = parseInt(episodeSelect.value || "1", 10);
-        const target = buildPlayerUrl(s, e);
-        if (playerFrame.src !== target) {
-          playerFrame.src = target;
-        }
-      }
-
-      seasonSelect.addEventListener("change", () => {
-        const s = parseInt(seasonSelect.value || "1", 10);
-        populateEpisodes(s);
-        updatePlayer();
-      });
-
-      episodeSelect.addEventListener("change", () => {
-        updatePlayer();
-      });
-
-      async function fetchSeriesMetadata() {
-        if (!rawId) {
-          populateSeasons(seasonsMap);
-          populateEpisodes(1);
-          updatePlayer();
-          return;
-        }
-
+      function decodeTpl(b64) {
+        if (!b64) return "";
         try {
-          let tmdbId = resolvedTmdb;
-
-          if (!tmdbId && resolvedImdb) {
-            const findRes = await fetch(
-              `https://api.themoviedb.org/3/find/${encodeURIComponent(resolvedImdb)}?api_key=${TMDB_API_KEY}&external_source=imdb_id`
-            );
-            if (findRes.ok) {
-              const findData = await findRes.json();
-              if (findData.tv_results && findData.tv_results.length > 0) {
-                tmdbId = String(findData.tv_results[0].id);
-                resolvedTmdb = tmdbId;
-              }
-            }
+          const norm = b64.replace(/-/g, "+").replace(/_/g, "/");
+          const pad = norm.length % 4 ? norm + "=".repeat(4 - (norm.length % 4)) : norm;
+          return decodeURIComponent(escape(atob(pad)));
+        } catch (e) {
+          try {
+            const norm = b64.replace(/-/g, "+").replace(/_/g, "/");
+            const pad = norm.length % 4 ? norm + "=".repeat(4 - (norm.length % 4)) : norm;
+            return atob(pad);
+          } catch (e2) {
+            return "";
           }
+        }
+      }
 
-          if (tmdbId) {
-            const tvRes = await fetch(
-              `https://api.themoviedb.org/3/tv/${encodeURIComponent(tmdbId)}?api_key=${TMDB_API_KEY}&append_to_response=external_ids`
-            );
-            if (tvRes.ok) {
-              const tvData = await tvRes.json();
-              if (!resolvedImdb && tvData.external_ids && tvData.external_ids.imdb_id) {
-                resolvedImdb = tvData.external_ids.imdb_id;
-              }
-              if (Array.isArray(tvData.seasons)) {
-                const newMap = {};
-                tvData.seasons.forEach(s => {
-                  if (s.season_number > 0 && s.episode_count > 0) {
-                    newMap[s.season_number] = s.episode_count;
-                  }
-                });
-                if (Object.keys(newMap).length > 0) {
-                  seasonsMap = newMap;
-                }
-              }
-            }
-          }
-        } catch (err) {
-          console.warn("TMDb metadata fallback:", err);
+      const decodedTemplate = decodeTpl(rawTpl);
+
+      function buildFromUniversalTemplate(tpl, id, s, e, vttUrl) {
+        const isImdb = /^tt\d+$/i.test(id);
+        const cleanId = id.replace(/^tmdb[-_]?/i, "");
+        const imdbVal = rawImdb || (isImdb ? cleanId : cleanId);
+        const tmdbVal = rawTmdb || (!isImdb ? cleanId : cleanId);
+        const encVtt = encodeURIComponent(vttUrl);
+
+        let u = tpl
+          .replace(/\{S\}/g, String(s))
+          .replace(/\{E\}/g, String(e))
+          .replace(/\{S2\}/g, pad2(s))
+          .replace(/\{E2\}/g, pad2(e))
+          .replace(/\{id\}/gi, encodeURIComponent(cleanId))
+          .replace(/\{imdb\}/gi, encodeURIComponent(imdbVal))
+          .replace(/\{tmdb\}/gi, encodeURIComponent(tmdbVal));
+
+        if (/\{VTT_RAW\}/i.test(u)) {
+          u = u.replace(/\{VTT_RAW\}/gi, vttUrl);
+        }
+        if (/\{VTT\}/i.test(u)) {
+          u = u.replace(/\{VTT\}/gi, encVtt);
+        }
+        return u;
+      }
+
+      function buildEmbedUrl(id, s, e, srv) {
+        const isImdb = /^tt\d+$/i.test(id);
+        const cleanId = id.replace(/^tmdb[-_]?/i, "");
+        const imdbVal = rawImdb || (isImdb ? cleanId : cleanId);
+        const tmdbVal = rawTmdb || (!isImdb ? cleanId : cleanId);
+        const vttUrl = `${SUB_BASE}/${encodeURIComponent(id)}/S${pad2(s)}E${pad2(e)}.vtt`;
+        const encVtt = encodeURIComponent(vttUrl);
+
+        // 1. Daca linkul contine formula universala (?tpl=...), o folosim direct (zero limitari!)
+        if (decodedTemplate) {
+          return buildFromUniversalTemplate(decodedTemplate, id, s, e, vttUrl);
         }
 
-        populateSeasons(seasonsMap);
-        populateEpisodes(parseInt(seasonSelect.value || "1", 10));
-        updatePlayer();
+        // 2. Fallback complet pentru toate cele 35+ servere din aplicatie
+        switch (srv) {
+          case "vidsrc":
+          case "vidsrcsh":
+            return `https://vidsrc.sh/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidsrc2":
+            return `https://vidsrc2.ru/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidsrcir":
+            return `https://vidsrc.ir/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vsembedru":
+            return `https://vsembed.ru/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vsembedsu":
+            return `https://vsembed.su/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "hnembed":
+            return `https://hnembed.cc/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vaplayer":
+            return `https://vaplayer.ru/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidsrcme":
+            return `https://vidsrc.me/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidsrcmeru":
+            return `https://vidsrcme.ru/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidsrc-meru":
+          case "vidsrc_meru":
+            return `https://vidsrc-me.ru/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidsrcbz":
+            return `https://vidsrc.bz/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidsrcgd":
+            return `https://vidsrc.gd/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidsrcmov":
+            return `https://vidsrc.mov/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidsrcto":
+            return `https://vidsrc.to/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidsrcfyi":
+            return `https://vidsrc.fyi/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidsrclink":
+            return `https://vidsrc.link/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidsrcbuzz":
+            return `https://vidsrc.buzz/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidsrcparty":
+            return `https://to.vidsrc.party/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?nextbutton=false&autonext=false&sub_file=${encVtt}`;
+          case "yapgrid":
+            return `https://yapgrid.com/embed/tv/${encodeURIComponent(tmdbVal)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidup":
+            return `https://vidup.to/tv/${encodeURIComponent(cleanId)}/${s}/${e}?autoPlay=true&nextbutton=false&episodeSelector=false&sub_url=${encVtt}`;
+          case "vidlux":
+            return `https://vidlux.xyz/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "embedbandit":
+            return isImdb
+              ? `https://embedbandit.com/embed/tv?imdb=${encodeURIComponent(cleanId)}&s=${s}&e=${e}&autonext=0&sub_url=${encVtt}`
+              : `https://embedbandit.com/embed/tv?tmdb=${encodeURIComponent(cleanId)}&s=${s}&e=${e}&autonext=0&sub_url=${encVtt}`;
+          case "nextgen":
+            return `https://nextgencloudfabric.com/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidsrcxyz":
+            return isImdb
+              ? `https://vidsrc.xyz/embed/tv?imdb=${encodeURIComponent(cleanId)}&season=${s}&episode=${e}&ds_lang=ro&sub_url=${encVtt}&autonext=0`
+              : `https://vidsrc.xyz/embed/tv?tmdb=${encodeURIComponent(cleanId)}&season=${s}&episode=${e}&ds_lang=ro&sub_url=${encVtt}&autonext=0`;
+          case "vidsrccc":
+            return `https://vidsrc.cc/v2/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?autoPlay=true&sub_file=${encVtt}&sub_label=Romana`;
+          case "vidfast":
+            return `https://vidfast.vc/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidspark":
+            return `https://vidspark.to/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidcoreio":
+            return `https://vidcore.io/tv/${encodeURIComponent(tmdbVal)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidcoreorg":
+            return `https://www.vidcore.org/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidking":
+            return `https://www.vidking.net/embed/tv/${encodeURIComponent(tmdbVal)}/${s}/${e}?episodeSelector=false&sub_url=${encVtt}`;
+          case "vidrocknet":
+            return `https://vidrock.net/tv/${encodeURIComponent(tmdbVal)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidrockru":
+            return `https://vidrock.ru/tv/${encodeURIComponent(tmdbVal)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidstorm":
+            return `https://vidstorm.ru/tv/${encodeURIComponent(tmdbVal)}/${s}/${e}?sub_url=${encVtt}`;
+          case "peachify":
+            return `https://peachify.net/embed/tv/${encodeURIComponent(tmdbVal)}/${s}/${e}?sub_url=${encVtt}`;
+          case "videasy":
+            return `https://videasy.xyz/embed/tv/${encodeURIComponent(tmdbVal)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidzee":
+            return `https://player.vidzee.wtf/embed/tv/${encodeURIComponent(tmdbVal)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidmario":
+            return `https://player.vidmario.net/embed/tv/${encodeURIComponent(tmdbVal)}/${s}/${e}?sub_url=${encVtt}`;
+          case "zxcstream":
+            return `https://zxcstream.cc/player/tv/${encodeURIComponent(tmdbVal)}/${s}/${e}?sub_url=${encVtt}`;
+          case "vidrift":
+            return `https://embed.vidrift.net/embed/tv/${encodeURIComponent(tmdbVal)}/${s}/${e}?sub_url=${encVtt}`;
+          case "cinesrc":
+            return `https://cinesrc.st/embed/tv/${encodeURIComponent(tmdbVal)}/${s}/${e}?sub_url=${encVtt}`;
+          case "nxsha":
+            return `https://nxsha.space/embed/tv/${encodeURIComponent(tmdbVal)}/${s}/${e}?sub_url=${encVtt}`;
+          case "movish":
+            return `https://movish.to/player/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "apiplayer":
+            return `https://apiplayer.ru/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "embedmaster":
+            return `https://embedmaster.link/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "2embed":
+            return `https://2embed.stream/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "embedapi":
+            return `https://watch.embed-api.stream/embed/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "xpass":
+            return `https://play.xpass.top/e/tv/${encodeURIComponent(cleanId)}/${s}/${e}?sub_url=${encVtt}`;
+          case "multiembed":
+          case "superembed":
+            return isImdb
+              ? `https://multiembed.mov/?video_id=${encodeURIComponent(cleanId)}&s=${s}&e=${e}&sub_url=${encVtt}&sub_label=Romana`
+              : `https://multiembed.mov/?video_id=${encodeURIComponent(cleanId)}&tmdb=1&s=${s}&e=${e}&sub_url=${encVtt}&sub_label=Romana`;
+          case "vidlink":
+          default:
+            return `https://vidlink.pro/tv/${encodeURIComponent(tmdbVal)}/${s}/${e}?autoplay=true&title=false&poster=false&nextbutton=false&episodeSelector=false&sub_file=${encVtt}&sub_label=Romana`;
+        }
       }
 
-      populateSeasons(seasonsMap);
-      populateEpisodes(1);
-      if (resolvedTmdb || resolveTemplate().idType !== "tmdb") {
-        updatePlayer();
+      function loadEpisode() {
+        if (!rawId) return;
+        player.src = buildEmbedUrl(rawId, season, episode, server);
+
+        const newUrl = new URL(window.location.href);
+        newUrl.searchParams.set("s", String(season));
+        newUrl.searchParams.set("e", String(episode));
+        window.history.replaceState({}, "", newUrl);
+        document.title = `Filmoteca - Sezon ${season} Episod ${episode}`;
       }
-      fetchSeriesMetadata();
+
+      seasonSelect.addEventListener("change", function () {
+        season = parseInt(seasonSelect.value, 10) || 1;
+        populateEpisodes(false);
+        loadEpisode();
+      });
+
+      episodeSelect.addEventListener("change", function () {
+        episode = parseInt(episodeSelect.value, 10) || 1;
+        loadEpisode();
+      });
+
+      populateSeasons();
+      populateEpisodes(true);
+      loadEpisode();
     })();
   </script>
 </body>
