@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vizionare Serial</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      background: #000;
+      overflow: hidden;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+    }
+    #player {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      border: none;
+      background: #000;
+    }
+    /* Zona discreta din stanga-sus (identica cu stilul playerului) */
+    #controls {
+      position: fixed;
+      top: 14px;
+      left: 16px;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(0, 0, 0, 0.72);
+      padding: 5px 8px;
+      border-radius: 6px;
+      backdrop-filter: blur(4px);
+      transition: opacity 0.35s ease;
+    }
+    #controls.hidden {
+      opacity: 0.15;
+    }
+    #controls:hover,
+    #controls:focus-within {
+      opacity: 1 !important;
+    }
+    select {
+      appearance: none;
+      -webkit-appearance: none;
+      background: rgba(25, 25, 25, 0.9);
+      color: #fff;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 4px;
+      padding: 4px 22px 4px 8px;
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+      cursor: pointer;
+      outline: none;
+      background-image: url("data:image/svg+xml;utf8,<svg fill='white' height='10' viewBox='0 0 24 24' width='10' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+      background-repeat: no-repeat;
+      background-position: right 6px center;
+    }
+    select:hover {
+      border-color: rgba(255, 255, 255, 0.55);
+      background-color: rgba(45, 45, 45, 0.95);
+    }
+    select option {
+      background: #141414;
+      color: #fff;
+      font-weight: 600;
+    }
+  </style>
+</head>
+<body>
+
+  <div id="controls">
+    <select id="seasonSelect" aria-label="Sezon"></select>
+    <select id="episodeSelect" aria-label="Episod"></select>
+  </div>
+
+  <iframe
+    id="player"
+    allowfullscreen
+    webkitallowfullscreen
+    mozallowfullscreen
+    allow="autoplay; fullscreen; encrypted-media; picture-in-picture"
+    referrerpolicy="origin">
+  </iframe>
+
+  <script>
+    (function () {
+      const params = new URLSearchParams(window.location.search);
+
+      // Parametri din link
+      const imdbId = (params.get("id") || "").trim();
+      let season = Math.max(1, parseInt(params.get("s") || "1", 10));
+      let episode = Math.max(1, parseInt(params.get("e") || "1", 10));
+      const server = (params.get("srv") || "vidlink").toLowerCase();
+      const maxSeasons = Math.max(season, parseInt(params.get("maxS") || "30", 10));
+      const maxEpisodes = Math.max(episode, parseInt(params.get("maxE") || "50", 10));
+
+      // Baza de subtitrari din repository-ul tau
+      const SUB_BASE = "https://flobr1.github.io/1/Seriale";
+
+      const seasonSelect = document.getElementById("seasonSelect");
+      const episodeSelect = document.getElementById("episodeSelect");
+      const player = document.getElementById("player");
+      const controls = document.getElementById("controls");
+
+      function pad2(num) {
+        return String(num).padStart(2, "0");
+      }
+
+      // Populeaza S01..Sxx si E01..Exx
+      for (let s = 1; s <= maxSeasons; s++) {
+        const opt = document.createElement("option");
+        opt.value = s;
+        opt.textContent = "S" + pad2(s);
+        if (s === season) opt.selected = true;
+        seasonSelect.appendChild(opt);
+      }
+
+      for (let e = 1; e <= maxEpisodes; e++) {
+        const opt = document.createElement("option");
+        opt.value = e;
+        opt.textContent = "E" + pad2(e);
+        if (e === episode) opt.selected = true;
+        episodeSelect.appendChild(opt);
+      }
+
+      function buildEmbedUrl(id, s, e, srv) {
+        const vttUrl = `${SUB_BASE}/${encodeURIComponent(id)}/S${pad2(s)}E${pad2(e)}.vtt`;
+        const encVtt = encodeURIComponent(vttUrl);
+
+        switch (srv) {
+          case "vidsrc":
+          case "vidsrcxyz":
+            return `https://vidsrc.xyz/embed/tv?imdb=${encodeURIComponent(id)}&season=${s}&episode=${e}&ds_lang=ro&sub_url=${encVtt}&autonext=0`;
+          case "vidsrccc":
+            return `https://vidsrc.cc/v2/embed/tv/${encodeURIComponent(id)}/${s}/${e}?autoPlay=true&sub_file=${encVtt}&sub_label=Romana`;
+          case "vidup":
+            return `https://vidup.to/tv/${encodeURIComponent(id)}/${s}/${e}?autoPlay=true&nextbutton=false&episodeSelector=false&sub_file=${encVtt}&sub_label=Romana`;
+          case "multiembed":
+          case "superembed":
+            return `https://multiembed.mov/?video_id=${encodeURIComponent(id)}&s=${s}&e=${e}&sub_url=${encVtt}&sub_label=Romana`;
+          case "vidlink":
+          default:
+            return `https://vidlink.pro/tv/${encodeURIComponent(id)}/${s}/${e}?autoplay=true&title=false&poster=false&nextbutton=false&episodeSelector=false&sub_file=${encVtt}&sub_label=Romana`;
+        }
+      }
+
+      function loadEpisode() {
+        if (!imdbId) return;
+        season = parseInt(seasonSelect.value, 10);
+        episode = parseInt(episodeSelect.value, 10);
+
+        player.src = buildEmbedUrl(imdbId, season, episode, server);
+
+        // Actualizeaza discret URL-ul ca la refresh sa ramana pe episodul curent
+        const newUrl = new URL(window.location.href);
+        newUrl.searchParams.set("s", season);
+        newUrl.searchParams.set("e", episode);
+        window.history.replaceState({}, "", newUrl);
+        document.title = `S${pad2(season)}E${pad2(episode)}`;
+      }
+
+      seasonSelect.addEventListener("change", loadEpisode);
+      episodeSelect.addEventListener("change", loadEpisode);
+
+      // Estompeaza discret casetele dupa 4 secunde ca sa nu deranjeze filmul
+      let fadeTimer;
+      function resetFade() {
+        controls.classList.remove("hidden");
+        clearTimeout(fadeTimer);
+        fadeTimer = setTimeout(() => {
+          controls.classList.add("hidden");
+        }, 4000);
+      }
+
+      controls.addEventListener("mouseenter", resetFade);
+      controls.addEventListener("touchstart", resetFade, { passive: true });
+      resetFade();
+
+      // Porneste primul episod cerut
+      loadEpisode();
+    })();
+  </script>
+</body>
+</html>
