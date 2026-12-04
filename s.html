@@ -3,6 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="s-format" content="2" />
   <title>Filmoteca - Vizionare Serial</title>
   <style>
     * {
@@ -25,61 +26,75 @@
       border: none;
       background: #000;
     }
-    /* Bara persistenta si bine vizibila din stanga-sus (nu dispare niciodata) */
+    /* Bara persistenta, mereu vizibila, in stanga-sus. Toate marimile pornesc de la --u si se scaleaza cu fereastra
+       (cadru mic, telefon, tableta, TV, proiector), iar bara ramane mica ca sa nu acopere butonul din centru. */
+    :root {
+      --u: clamp(9px, 2.3vmin, 24px);
+    }
     #controls {
       position: fixed;
-      top: 14px;
-      left: 16px;
+      top: calc(var(--u) * 0.9);
+      left: calc(var(--u) * 1.1);
       z-index: 2147483647;
       display: flex;
       flex-direction: column;
-      gap: 8px;
+      gap: calc(var(--u) * 0.55);
+      width: max-content;
+      max-width: calc(100vw - var(--u) * 2.2);
       background: rgba(12, 12, 20, 0.90);
       border: 1.5px solid rgba(255, 255, 255, 0.28);
-      padding: 10px 14px;
-      border-radius: 10px;
+      padding: calc(var(--u) * 0.7) calc(var(--u) * 0.85);
+      border-radius: calc(var(--u) * 0.8);
       box-shadow: 0 6px 24px rgba(0, 0, 0, 0.78);
       backdrop-filter: blur(6px);
-      max-width: calc(100vw - 32px);
     }
     #brandLabel {
       color: #ffffff;
-      font-size: 15px;
+      font-size: calc(var(--u) * 1.15);
       font-weight: 800;
       letter-spacing: 0.2px;
       line-height: 1.25;
+      text-align: center;
       text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95);
       white-space: nowrap;
     }
+    /* Cele doua casete impart exact latimea chenarului, aliniate cu textul de sus */
     #selectorsRow {
       display: flex;
-      align-items: center;
-      gap: 10px;
-      flex-wrap: wrap;
+      align-items: stretch;
+      gap: calc(var(--u) * 0.6);
+      width: 100%;
     }
     select {
       appearance: none;
       -webkit-appearance: none;
-      min-width: 138px;
-      height: 42px;
+      flex: 1 1 0;
+      min-width: 0;
+      height: calc(var(--u) * 3.4);
       background: #1b1b29;
       color: #ffffff;
       border: 1.5px solid rgba(255, 255, 255, 0.42);
-      border-radius: 7px;
-      padding: 0 34px 0 14px;
-      font-size: 16px;
+      border-radius: calc(var(--u) * 0.55);
+      padding: 0 calc(var(--u) * 2.4) 0 calc(var(--u) * 1);
+      font-size: calc(var(--u) * 1.25);
       font-weight: 700;
       letter-spacing: 0.3px;
       cursor: pointer;
       outline: none;
-      background-image: url("data:image/svg+xml;utf8,<svg fill='white' height='14' viewBox='0 0 24 24' width='14' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
+      background-image: url("data:image/svg+xml;utf8,<svg fill='white' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'><path d='M7 10l5 5 5-5z'/></svg>");
       background-repeat: no-repeat;
-      background-position: right 10px center;
+      background-size: calc(var(--u) * 1.2) calc(var(--u) * 1.2);
+      background-position: right calc(var(--u) * 0.7) center;
     }
     select:hover,
     select:focus {
       border-color: #ff3b3b;
       background-color: #26263a;
+    }
+    /* Focus clar pentru telecomanda de TV / tastatura */
+    select:focus-visible {
+      outline: 3px solid #ff3b3b;
+      outline-offset: 2px;
     }
     select option {
       background: #14141f;
@@ -87,23 +102,13 @@
       font-size: 15px;
       font-weight: 600;
     }
-    @media (max-width: 520px) {
-      #controls {
-        top: 10px;
-        left: 10px;
-        padding: 8px 10px;
-        gap: 6px;
-      }
-      #brandLabel {
-        font-size: 13px;
-        white-space: normal;
-      }
-      select {
-        min-width: 122px;
-        height: 38px;
-        font-size: 15px;
-        padding: 0 28px 0 10px;
-      }
+    /* Ecrane tactile (telefon / tableta): tinte de atingere de minimum 44px */
+    @media (pointer: coarse) and (min-height: 400px) {
+      select { min-height: 44px; }
+    }
+    /* Cadru foarte mic: ramane doar selectorul, fara text */
+    @media (max-height: 240px), (max-width: 300px) {
+      #brandLabel { display: none; }
     }
   </style>
 </head>
@@ -128,28 +133,58 @@
 
   <script>
     (function () {
-      const params = new URLSearchParams(window.location.search);
+      // Format scurt:  ?ID~server~episoade~tmdb~sablon~imdb~S.E   (ex: ?tt40385667~vidsrc~6)
+      // Format vechi:  ?id=...&srv=...&ep=...   (ramane valid, linkurile vechi merg in continuare)
+      const rawSearch = window.location.search.replace(/^\?/, "");
+      const firstPart = rawSearch.split("&")[0];
+      const isShort = firstPart !== "" && firstPart.indexOf("=") === -1;
+      let F = [];
+      if (isShort) {
+        let dec = firstPart;
+        try { dec = decodeURIComponent(firstPart); } catch (e) {}
+        F = dec.split("~");
+      }
+      const fld = function (i) { return (F[i] || "").trim(); };
+      const params = new URLSearchParams(isShort ? "" : window.location.search);
 
-      const rawId = (params.get("id") || "").trim();
-      const rawImdb = (params.get("imdb") || "").trim();
-      const rawTmdb = (params.get("tmdb") || "").trim();
-      let season = Math.max(1, parseInt(params.get("s") || "1", 10) || 1);
-      let episode = Math.max(1, parseInt(params.get("e") || "1", 10) || 1);
-      const server = (params.get("srv") || "vidlink").toLowerCase();
-      const rawTpl = (params.get("tpl") || "").trim();
+      const rawId = isShort ? fld(0) : (params.get("id") || "").trim();
+      const rawImdb = isShort ? fld(5) : (params.get("imdb") || "").trim();
+      const rawTmdb = isShort ? fld(3) : (params.get("tmdb") || "").trim();
+      let season = 1;
+      let episode = 1;
+      if (isShort) {
+        const mse = fld(6).match(/^(\d+)\.(\d+)$/);
+        if (mse) {
+          season = Math.max(1, parseInt(mse[1], 10) || 1);
+          episode = Math.max(1, parseInt(mse[2], 10) || 1);
+        }
+      } else {
+        season = Math.max(1, parseInt(params.get("s") || "1", 10) || 1);
+        episode = Math.max(1, parseInt(params.get("e") || "1", 10) || 1);
+      }
+      const server = ((isShort ? fld(1) : (params.get("srv") || "vidlink")) || "vidlink").toLowerCase();
+      const rawTpl = isShort ? fld(4) : (params.get("tpl") || "").trim();
 
-      // Date exacte per sezon din link: ep=8,10,6 (Sezon 1 = 8 ep, Sezon 2 = 10 ep, Sezon 3 = 6 ep)
-      const epParam = (params.get("ep") || "").trim();
+      // Date exacte per sezon din link: 8,10,6 (Sezon 1 = 8 ep, Sezon 2 = 10 ep, Sezon 3 = 6 ep) sau 3x24 (3 sezoane, 24 ep)
+      const epParam = (isShort ? fld(2) : (params.get("ep") || "")).trim();
       let seasonEpisodes = [];
+      let maxSParam = parseInt(params.get("maxS") || "1", 10) || 1;
+      let maxEParam = parseInt(params.get("maxE") || "1", 10) || 1;
       if (epParam) {
-        seasonEpisodes = epParam
-          .split(",")
-          .map(x => parseInt(x.trim(), 10))
-          .filter(n => Number.isFinite(n) && n > 0);
+        const mx = epParam.match(/^(\d+)x(\d+)$/i);
+        if (mx) {
+          maxSParam = parseInt(mx[1], 10) || 1;
+          maxEParam = parseInt(mx[2], 10) || 1;
+        } else {
+          seasonEpisodes = epParam
+            .split(",")
+            .map(x => parseInt(x.trim(), 10))
+            .filter(n => Number.isFinite(n) && n > 0);
+        }
       }
 
-      const fallbackMaxS = Math.max(season, parseInt(params.get("maxS") || "1", 10) || 1);
-      const fallbackMaxE = Math.max(episode, parseInt(params.get("maxE") || "1", 10) || 1);
+      const fallbackMaxS = Math.max(season, maxSParam);
+      const fallbackMaxE = Math.max(episode, maxEParam);
 
       const totalSeasons = seasonEpisodes.length > 0
         ? Math.max(season, seasonEpisodes.length)
@@ -178,7 +213,7 @@
         for (let s = 1; s <= totalSeasons; s++) {
           const opt = document.createElement("option");
           opt.value = String(s);
-          opt.textContent = "Sezon " + s;
+          opt.textContent = "Alege Sezon " + s;
           if (s === season) opt.selected = true;
           seasonSelect.appendChild(opt);
         }
@@ -193,11 +228,37 @@
         for (let e = 1; e <= count; e++) {
           const opt = document.createElement("option");
           opt.value = String(e);
-          opt.textContent = "Episod " + e;
+          opt.textContent = "Alege Episod " + e;
           if (e === episode) opt.selected = true;
           episodeSelect.appendChild(opt);
         }
       }
+
+      // Tabelul serverelor (cod scurt -> sablon). Il completeaza automat aplicatia (butonul „Salveaza s.html”).
+      /* SRV_TABLE_BEGIN */
+      const SRV_TABLE = {
+        "vidsrc": "https://vidsrc.sh/embed/tv/{id}/{S}/{E}?sub_url={VTT_RAW}",
+        "vidsrc2": "https://vidsrc2.ru/embed/tv/{id}/{S}/{E}?sub_url={VTT_RAW}",
+        "vidsrcir": "https://vidsrc.ir/embed/tv/{id}/{S}/{E}?sub_url={VTT_RAW}",
+        "vsembedru": "https://vsembed.ru/embed/tv/{id}/{S}/{E}?sub_url={VTT_RAW}",
+        "vidsrcme": "https://vidsrc.me/embed/tv/{id}/{S}/{E}?sub_url={VTT_RAW}",
+        "vsembedsu": "https://vsembed.su/embed/tv/{id}/{S}/{E}?sub_url={VTT_RAW}",
+        "hnembed": "https://hnembed.cc/embed/tv/{id}/{S}/{E}?sub_url={VTT_RAW}",
+        "vaplayer": "https://vaplayer.ru/embed/tv/{id}/{S}/{E}?sub_url={VTT_RAW}",
+        "vidsrcbz": "https://vidsrc.bz/embed/tv/{id}/{S}/{E}?sub_url={VTT_RAW}",
+        "vidsrcgd": "https://vidsrc.gd/embed/tv/{id}/{S}/{E}?sub_url={VTT_RAW}",
+        "vidsrcparty": "https://to.vidsrc.party/embed/tv/{id}/{S}/{E}?nextbutton=false&autonext=false&sub_file={VTT_RAW}",
+        "yapgrid": "https://yapgrid.com/embed/tv/{tmdb}/{S}/{E}?sub_url={VTT_RAW}",
+        "vidup": "https://vidup.to/tv/{id}/{S}/{E}?sub_url={VTT_RAW}",
+        "vidlux": "https://vidlux.xyz/embed/tv/{id}/{S}/{E}?sub_url={VTT_RAW}",
+        "vidlink": "https://vidlink.pro/tv/{tmdb}/{S}/{E}?nextbutton=false&sub_file={VTT_RAW}",
+        "embedbandit": "https://embedbandit.com/embed/tv/{id}/{S}/{E}?autonext=false&sub_url={VTT_RAW}",
+        "nextgen": "https://nextgencloudfabric.com/embed/tv/{id}/{S}/{E}?sub_url={VTT_RAW}",
+        "vidsrcparty2": "https://to.vidsrc.party/embed/tv/{tmdb}/{S}/{E}?nextbutton=false&resume=true&sub_file={VTT_RAW}",
+      };
+      /* SRV_TABLE_END */
+      // Coduri care existau deja in varianta veche (linkurile vechi cu id=…&srv=… se comporta exact ca inainte)
+      const LEGACY_SRV = new Set(["2embed", "apiplayer", "cinesrc", "embedapi", "embedbandit", "embedmaster", "hnembed", "movish", "multiembed", "nextgen", "nxsha", "peachify", "superembed", "vaplayer", "vidcoreio", "vidcoreorg", "videasy", "vidfast", "vidking", "vidlink", "vidlux", "vidmario", "vidrift", "vidrocknet", "vidrockru", "vidspark", "vidsrc", "vidsrc-meru", "vidsrc2", "vidsrc_meru", "vidsrcbuzz", "vidsrcbz", "vidsrccc", "vidsrcfyi", "vidsrcgd", "vidsrcir", "vidsrclink", "vidsrcme", "vidsrcmeru", "vidsrcmov", "vidsrcparty", "vidsrcsh", "vidsrcto", "vidsrcxyz", "vidstorm", "vidup", "vidzee", "vsembedru", "vsembedsu", "xpass", "yapgrid", "zxcstream"]);
 
       function decodeTpl(b64) {
         if (!b64) return "";
@@ -256,7 +317,12 @@
           return buildFromUniversalTemplate(decodedTemplate, id, s, e, vttUrl);
         }
 
-        // 2. Fallback complet pentru toate cele 35+ servere din aplicatie
+        // 2. Sablonul serverului din tabel (linkuri scurte, sau coduri care nu existau in varianta veche)
+        if (SRV_TABLE[srv] && (isShort || !LEGACY_SRV.has(srv))) {
+          return buildFromUniversalTemplate(SRV_TABLE[srv], id, s, e, vttUrl);
+        }
+
+        // 3. Fallback complet pentru toate cele 35+ servere din aplicatie
         switch (srv) {
           case "vidsrc":
           case "vidsrcsh":
@@ -373,10 +439,18 @@
         if (!rawId) return;
         player.src = buildEmbedUrl(rawId, season, episode, server);
 
-        const newUrl = new URL(window.location.href);
-        newUrl.searchParams.set("s", String(season));
-        newUrl.searchParams.set("e", String(episode));
-        window.history.replaceState({}, "", newUrl);
+        if (isShort) {
+          const g = F.slice();
+          while (g.length < 7) g.push("");
+          g[6] = (season === 1 && episode === 1) ? "" : (season + "." + episode);
+          while (g.length && g[g.length - 1] === "") g.pop();
+          window.history.replaceState({}, "", window.location.pathname + "?" + g.join("~"));
+        } else {
+          const newUrl = new URL(window.location.href);
+          newUrl.searchParams.set("s", String(season));
+          newUrl.searchParams.set("e", String(episode));
+          window.history.replaceState({}, "", newUrl);
+        }
         document.title = `Filmoteca - Sezon ${season} Episod ${episode}`;
       }
 
