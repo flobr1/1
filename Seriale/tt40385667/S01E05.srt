@@ -1,0 +1,2354 @@
+﻿1
+00:00:17,227 --> 00:00:18,603
+ANTERIOR...
+
+2
+00:00:18,728 --> 00:00:20,439
+<i>Vrei să fac rost de hartă,</i>
+
+3
+00:00:20,522 --> 00:00:23,400
+<i>să recuperez comoara lui Flint,
+și pe urmă ce?</i>
+
+4
+00:00:23,483 --> 00:00:25,527
+<i>Redirecționează banii spre Santo Domingo.</i>
+
+5
+00:00:25,610 --> 00:00:28,613
+<i>L-am identificat pe conducător: Makandal.</i>
+
+6
+00:00:28,696 --> 00:00:30,608
+<i>Te lăsăm în derivă, căpitane.</i>
+
+7
+00:00:31,158 --> 00:00:34,035
+<i>Ăsta nu e un loc pentru un om cinstit.</i>
+
+8
+00:00:34,118 --> 00:00:37,330
+<i>Harta. Nu e niciun X care să marcheze locul.</i>
+
+9
+00:00:37,413 --> 00:00:39,457
+<i>Seis Majri A Chrysos.</i>
+
+10
+00:00:39,540 --> 00:00:41,417
+<i>Și doar un singur om, ăla pe care l-am
+salvat,</i>
+
+11
+00:00:41,500 --> 00:00:43,294
+<i>știe ce înseamnă.</i>
+
+12
+00:00:43,377 --> 00:00:45,379
+<i>Ai ucide speranța de libertate
+a poporului tău</i>
+
+13
+00:00:45,462 --> 00:00:46,798
+<i>pentru interesele tale?</i>
+
+14
+00:00:46,881 --> 00:00:49,467
+<i>Eu nu am niciun popor.</i>
+
+15
+00:00:49,550 --> 00:00:51,886
+<i>Arată-i puțin respect noului căpitan.</i>
+
+16
+00:00:53,177 --> 00:00:56,014
+<i>Vă desenez harta când voi fi
+pe Insula Scheletelor.</i>
+
+17
+00:00:56,097 --> 00:00:57,474
+<i>Domnule Baker!</i>
+
+18
+00:00:57,557 --> 00:00:59,726
+<i>Dă ștreangul ăla jos.</i>
+
+19
+00:01:19,995 --> 00:01:21,831
+Te bucuri de spectacol, domnule Graham?
+
+20
+00:01:21,914 --> 00:01:23,790
+O încântare, tinere Hawkins.
+
+21
+00:01:26,084 --> 00:01:27,669
+Pământ la orizont!
+
+22
+00:01:42,391 --> 00:01:46,395
+Da! E Insula Scheletelor!
+
+23
+00:01:47,855 --> 00:01:49,649
+Domnule Cameron!
+
+24
+00:01:49,774 --> 00:01:52,193
+Ia cursul spre destinația noastră!
+
+25
+00:01:52,276 --> 00:01:54,946
+Înainte ca soarele să apună a treia oară,
+
+26
+00:01:55,029 --> 00:01:57,532
+insula asta va fi colonia noastră a
+bogăției!
+
+27
+00:01:57,615 --> 00:01:59,533
+<i>Da!</i>
+
+28
+00:02:05,248 --> 00:02:06,414
+Jim.
+
+29
+00:02:07,499 --> 00:02:10,043
+A trebuit să mă supun revoltei lui Silver,
+
+30
+00:02:10,126 --> 00:02:13,421
+dar vreau să recuperez corabia.
+
+31
+00:02:14,798 --> 00:02:17,884
+Cu ajutorul tău și al domnului Graham.
+
+32
+00:02:22,681 --> 00:02:24,556
+Nu doar corabia, domnule Cameron.
+
+33
+00:02:25,975 --> 00:02:27,893
+Luăm și comoara căpitanului Flint.
+
+34
+00:03:19,462 --> 00:03:24,214
+INSULA COMORII
+ep.5
+
+35
+00:03:26,241 --> 00:03:28,869
+Căpitanul Flint a ales trei oameni,
+
+36
+00:03:28,952 --> 00:03:31,412
+ca să-l ajute să care prada noastră.
+
+37
+00:03:33,080 --> 00:03:34,206
+Black Dog...
+
+38
+00:03:34,999 --> 00:03:37,752
+Datorită lui, bătrâna Albatross naviga
+
+39
+00:03:37,877 --> 00:03:42,465
+mai iute și mai lin ca trăsura unui zeu
+al soarelui.
+
+40
+00:03:45,092 --> 00:03:49,764
+Orbul Pew cânta la vioară
+de păleau și îngerii.
+
+41
+00:03:51,140 --> 00:03:52,433
+Și Ben Gunn...
+
+42
+00:03:53,434 --> 00:03:56,520
+doctorul nostru. Făcea miresme
+
+43
+00:03:56,603 --> 00:04:00,273
+ce-i sculau pe morți și ne dădea licori
+
+44
+00:04:00,356 --> 00:04:03,985
+ce dădeau curaj fricoșilor și tărie
+celor slabi.
+
+45
+00:04:05,403 --> 00:04:08,740
+Trei zile și trei nopți
+
+46
+00:04:08,823 --> 00:04:12,452
+am stat la tribordul măreței Albatross.
+
+47
+00:04:13,328 --> 00:04:19,833
+Și căpitanul Flint s-a întors de pe
+insula aia blestemată.
+
+48
+00:04:21,085 --> 00:04:24,797
+Singur, dar cu o poveste grozavă.
+
+49
+00:04:24,922 --> 00:04:28,801
+Că Insula Scheletelor ar fi un demon
+care a prins viață,
+
+50
+00:04:30,094 --> 00:04:33,180
+iar ceilalți trei au pierit din pricina
+monștrilor și a urgiei,
+
+51
+00:04:33,263 --> 00:04:37,101
+după ce îngropaseră comoara.
+
+52
+00:04:39,185 --> 00:04:40,770
+„Unde”, am întrebat...
+
+53
+00:04:42,480 --> 00:04:45,441
+<i>„Unde e mai exact comoara, căpitane Flint?”</i>
+
+54
+00:04:49,695 --> 00:04:51,031
+<i>În iad!</i>
+
+55
+00:04:51,114 --> 00:04:52,240
+În iad.
+
+56
+00:04:53,783 --> 00:04:55,785
+Da, camarazi.
+
+57
+00:04:55,868 --> 00:04:57,995
+A spus doar: „În iad.”
+
+58
+00:05:00,123 --> 00:05:04,835
+Așadar, un marș de o zi până la pradă,
+
+59
+00:05:04,960 --> 00:05:07,713
+două zile s-o aducem încoace!
+
+60
+00:05:07,796 --> 00:05:10,425
+Voi numi o echipă de cinci oameni!
+
+61
+00:05:11,383 --> 00:05:15,304
+Câte unul pentru fiecare mâner al cufărului.
+
+62
+00:05:15,387 --> 00:05:16,972
+Și unul de rezervă,
+
+63
+00:05:18,265 --> 00:05:19,808
+dacă pățește vreunul ceva.
+
+64
+00:05:22,352 --> 00:05:25,271
+Mai întâi: eu și piciorul meu de lemn.
+
+65
+00:05:26,564 --> 00:05:29,859
+- În al doilea rând: persoana ta.
+- Fără mine oricum nu găsești nimic.
+
+66
+00:05:32,695 --> 00:05:34,697
+Și încă doi flăcăi vânjoși.
+
+67
+00:05:36,031 --> 00:05:37,324
+Domnul Arrow!
+
+68
+00:05:38,617 --> 00:05:40,661
+Și amabilul locotenent de aici.
+
+69
+00:05:41,704 --> 00:05:43,289
+Sunt de acord cu domnul Arrow.
+
+70
+00:05:44,790 --> 00:05:48,126
+Dar cum am harta doar în minte,
+
+71
+00:05:48,209 --> 00:05:50,837
+avem nevoie de un om care să navigheze
+în siguranță.
+
+72
+00:05:52,297 --> 00:05:55,925
+Unul care și-a trădat jurământul.
+
+73
+00:05:56,050 --> 00:05:57,677
+Domnul Cameron!
+
+74
+00:05:57,760 --> 00:06:01,014
+Compania puștiului ăstuia obraznic
+îmi displace profund.
+
+75
+00:06:01,097 --> 00:06:03,558
+Ăsta nu e un argument, domnule.
+
+76
+00:06:03,641 --> 00:06:05,268
+Vii cu noi pe uscat.
+
+77
+00:06:08,855 --> 00:06:11,357
+Și pentru memoria mea ar fi mai bine
+
+78
+00:06:11,440 --> 00:06:13,775
+să-l știu pe domnul Graham alături de mine.
+
+79
+00:06:23,076 --> 00:06:24,369
+Domnul Graham?
+
+80
+00:06:25,204 --> 00:06:27,540
+Care te-a târât pe tine și pe draga ta mamă
+tot drumul
+
+81
+00:06:27,623 --> 00:06:29,250
+de la Bristol încoace?
+
+82
+00:06:29,333 --> 00:06:32,668
+Fără Graham, nu ai hartă, nici comoară.
+
+83
+00:06:34,921 --> 00:06:36,214
+Domnule Arrow.
+
+84
+00:06:38,257 --> 00:06:41,177
+- Adu-mi borcanul cu miere!
+- Da, căpitane Silver.
+
+85
+00:06:42,513 --> 00:06:46,307
+Camarazi, cât lipsim noi trei zile,
+
+86
+00:06:46,390 --> 00:06:49,185
+ascultați de ordinele căpitanului vostru.
+
+87
+00:06:49,268 --> 00:06:53,064
+Vi se ordonă tuturor să vă bucurați
+din plin,
+
+88
+00:06:53,147 --> 00:06:56,108
+după pofta inimii, de cel mai bun rom
+
+89
+00:06:56,191 --> 00:07:00,279
+de sub catargul Amiralului Dumnezeu.
+
+90
+00:07:00,362 --> 00:07:04,825
+Rații duble, până vom ridica pânzele
+spre Anglia,
+
+91
+00:07:04,908 --> 00:07:06,993
+bogați ca împărații!
+
+92
+00:07:07,118 --> 00:07:09,788
+Da!
+
+93
+00:07:41,859 --> 00:07:44,738
+- Ai mare grijă de sacul ăsta, dle Arrow.
+- Da, căpitane Silver.
+
+94
+00:07:44,821 --> 00:07:46,698
+Acolo e muniția noastră de rezervă.
+
+95
+00:08:03,630 --> 00:08:05,341
+Trei pistoale, domnilor.
+
+96
+00:08:05,424 --> 00:08:08,344
+Unul pentru domnul Cameron, unul
+pentru domnul Arrow
+
+97
+00:08:08,427 --> 00:08:10,137
+și unul pentru mine.
+
+98
+00:08:16,893 --> 00:08:18,603
+A sosit momentul, Jim.
+
+99
+00:08:21,857 --> 00:08:23,317
+Desenează harta!
+
+100
+00:08:26,736 --> 00:08:29,532
+Domnilor, harta asta
+
+101
+00:08:29,615 --> 00:08:32,784
+constă într-o reprezentare artistică și
+complicată
+
+102
+00:08:32,867 --> 00:08:35,828
+a unui semicerc înconjurat de trei
+triunghiuri.
+
+103
+00:08:35,911 --> 00:08:37,789
+Triunghiurile, după părerea mea,
+
+104
+00:08:37,872 --> 00:08:41,167
+reprezintă planul a trei părți din insulă.
+
+105
+00:08:42,501 --> 00:08:45,504
+Iar semicercul simbolizează iadul.
+
+106
+00:08:46,589 --> 00:08:48,298
+Unde zace comoara.
+
+107
+00:08:48,381 --> 00:08:50,676
+Și ne spune asta și la ce triunghi
+
+108
+00:08:50,759 --> 00:08:52,177
+trebuie să ajungem mai întâi?
+
+109
+00:08:52,260 --> 00:08:56,223
+Flint a născocit o ghicitoare grea și
+rafinată.
+
+110
+00:08:56,306 --> 00:08:59,810
+Fiecare dintre triunghiurile astea
+conține simboluri, cuvinte, săgeți,
+
+111
+00:08:59,893 --> 00:09:01,311
+pe care eu și mama
+
+112
+00:09:01,394 --> 00:09:03,814
+în ultimele săptămâni
+
+113
+00:09:03,897 --> 00:09:05,650
+am încercat să le descifrăm.
+
+114
+00:09:07,442 --> 00:09:09,277
+Totul sună groaznic de vag, James.
+
+115
+00:09:10,611 --> 00:09:12,363
+Așa e, domnule Graham.
+
+116
+00:09:12,446 --> 00:09:15,283
+Mintea căpitanului Flint e o enigmă
+în sine...
+
+117
+00:09:15,366 --> 00:09:17,451
+Desenează harta, ca s-o putem rezolva!
+
+118
+00:09:22,289 --> 00:09:24,750
+Nu-ți face griji, domnule Silver.
+
+119
+00:09:50,858 --> 00:09:52,485
+Trei degete, camarazi.
+
+120
+00:09:52,568 --> 00:09:54,362
+Așezate așa, par să...
+
+121
+00:09:55,405 --> 00:09:57,614
+reprezinte ceea ce vedeți acolo sus.
+
+122
+00:10:00,242 --> 00:10:02,077
+Triunghiul ăsta e punctul nostru de plecare.
+
+123
+00:10:03,954 --> 00:10:06,874
+Trebuie să urmăm o linie dreaptă
+
+124
+00:10:06,957 --> 00:10:09,711
+spre sud-sud-est. Încolo!
+
+125
+00:10:11,878 --> 00:10:15,006
+Un pătrat. Pe hartă e roșu.
+
+126
+00:10:16,800 --> 00:10:19,718
+Și nu vrei să ne desenezi și al doilea
+triunghi?
+
+127
+00:10:22,263 --> 00:10:23,347
+Nu, domnule Graham.
+
+128
+00:10:24,473 --> 00:10:26,308
+- Nu vreau.
+- Am înțeles.
+
+129
+00:10:27,268 --> 00:10:30,438
+Ni-l arăți pe al doilea abia când
+ajungem la pătrat.
+
+130
+00:10:30,521 --> 00:10:33,775
+Așa doar mă apăr
+de pornirile tale ucigașe,
+
+131
+00:10:33,858 --> 00:10:34,900
+căpitane Silver.
+
+132
+00:10:35,901 --> 00:10:41,614
+Suntem doar o mică trupă pe insula
+asta blestemată.
+
+133
+00:10:42,782 --> 00:10:44,701
+Dacă dă greș unul, dăm greș toți.
+
+134
+00:10:44,784 --> 00:10:48,204
+Dacă moare unul, vom muri toți.
+
+135
+00:10:49,497 --> 00:10:53,377
+De aici încolo, ar fi mai bine să fim
+tovarăși.
+
+136
+00:10:53,460 --> 00:10:54,836
+Până când recuperăm comoara
+
+137
+00:10:54,919 --> 00:10:57,172
+și o ducem pe corabia ta.
+
+138
+00:10:57,297 --> 00:10:58,715
+Da.
+
+139
+00:10:58,798 --> 00:10:59,798
+Și pe urmă?
+
+140
+00:11:00,717 --> 00:11:03,636
+Avem un drum lung și greu în față.
+
+141
+00:11:03,719 --> 00:11:05,471
+Și după poveștile căpitanului Flint...
+
+142
+00:11:06,889 --> 00:11:08,682
+pe aici sunt monștri.
+
+143
+00:11:16,315 --> 00:11:21,862
+<i>Triunghi. Trei degete. Sud-sud-est.</i>
+
+144
+00:11:21,945 --> 00:11:23,864
+<i>Pătratul roșu.</i>
+
+145
+00:11:34,582 --> 00:11:36,751
+Ai încredere în ei, domnule locotenent?
+
+146
+00:11:36,834 --> 00:11:38,878
+Nici ei nu au deloc încredere în ei înșiși!
+
+147
+00:11:38,961 --> 00:11:41,548
+- Silver e căpitanul nostru.
+- Da.
+
+148
+00:11:41,631 --> 00:11:44,342
+O să-i taie gâtul băiatului!
+
+149
+00:11:44,425 --> 00:11:46,428
+Și lui Graham la fel!
+
+150
+00:11:46,511 --> 00:11:50,263
+Și vom avea toată comoara aia
+frumoasă doar pentru noi, băieți!
+
+151
+00:11:50,388 --> 00:11:53,016
+Dumnezeu să-l binecuvânteze pe regele Billy!
+
+152
+00:11:53,099 --> 00:11:55,686
+Și Dumnezeu să-l binecuvânteze pe
+Long John Silver!
+
+153
+00:11:55,769 --> 00:11:57,354
+Da!
+
+154
+00:11:57,437 --> 00:11:58,856
+Long John Silver!
+
+155
+00:11:58,939 --> 00:12:00,190
+Da!
+
+156
+00:12:03,193 --> 00:12:04,653
+Pe acolo trebuie s-o luăm.
+
+157
+00:12:05,695 --> 00:12:07,364
+Drept prin valea aia.
+
+158
+00:12:27,883 --> 00:12:30,052
+O adevărată ghicitoare, Jim.
+
+159
+00:12:30,135 --> 00:12:32,680
+Și nu vorbesc despre hartă.
+
+160
+00:12:32,763 --> 00:12:35,599
+Cinci oameni pentru a căra un cufăr
+cu patru mânere.
+
+161
+00:12:35,682 --> 00:12:39,686
+Silver vrea să mă omoare înainte de
+sfârșitul zilei.
+
+162
+00:12:39,769 --> 00:12:41,773
+Voi ști cum să împiedic asta.
+
+163
+00:12:41,856 --> 00:12:43,940
+Până când rămâi fără triunghiuri.
+
+164
+00:12:44,023 --> 00:12:45,775
+Trei oameni, trei pistoale.
+
+165
+00:12:46,693 --> 00:12:48,235
+Domnul Cameron e de partea noastră.
+
+166
+00:12:49,904 --> 00:12:50,947
+Ahoi, voi cei din față!
+
+167
+00:12:52,240 --> 00:12:55,326
+Ce tot bârfiți acolo, ca două precupețe?
+
+168
+00:12:55,451 --> 00:12:58,787
+Nimic important, domnule Silver.
+
+169
+00:12:58,870 --> 00:13:01,290
+Ne amintim doar de răposata mea mamă,
+
+170
+00:13:01,415 --> 00:13:03,041
+dacă ții neapărat să știi.
+
+171
+00:13:34,989 --> 00:13:36,324
+Fir-ar să fie.
+
+172
+00:13:36,449 --> 00:13:38,200
+Asta e singura noastră muniție!
+
+173
+00:13:39,910 --> 00:13:42,955
+- Acum e nefolositoare!
+- Iartă-mă, căpitane.
+
+174
+00:13:43,038 --> 00:13:44,873
+Asta rămâne între noi!
+
+175
+00:14:02,307 --> 00:14:03,725
+Apă proaspătă, camarazi!
+
+176
+00:14:06,685 --> 00:14:07,938
+Bea tu mai întâi din ea, dle.
+
+177
+00:14:09,396 --> 00:14:11,732
+Sunt doar patru mânere la cufăr.
+
+178
+00:14:11,815 --> 00:14:14,318
+Văd că știi să socotești.
+
+179
+00:14:22,576 --> 00:14:25,245
+Bănuiesc că ar trebui să beau și din a ta?
+
+180
+00:14:34,629 --> 00:14:35,755
+Nu e nevoie.
+
+181
+00:14:39,550 --> 00:14:42,220
+Deci, domnule, s-a dus muniția ta de
+rezervă.
+
+182
+00:14:46,057 --> 00:14:47,100
+Da.
+
+183
+00:14:47,183 --> 00:14:49,394
+Doar trei gloanțe pentru trei pistoale.
+
+184
+00:14:52,981 --> 00:14:55,524
+Unul pentru mine, unul pentru Jim...
+
+185
+00:14:55,607 --> 00:14:56,859
+Pentru cine e al treilea?
+
+186
+00:14:56,942 --> 00:14:58,861
+Te crezi prea important.
+
+187
+00:14:58,944 --> 00:15:02,030
+Gloanțele sunt să ne apere de
+monștri și pericole.
+
+188
+00:15:04,658 --> 00:15:05,826
+Firește.
+
+189
+00:16:00,045 --> 00:16:01,795
+Ce blestemăție mai e și asta?
+
+190
+00:16:08,635 --> 00:16:11,974
+Ăla e un zeu al vechilor caribi.
+
+191
+00:16:12,057 --> 00:16:14,975
+Trăiau aici dinainte să se fi născut
+Iisus.
+
+192
+00:16:16,018 --> 00:16:18,729
+Ziceai că insula e nelocuită?
+
+193
+00:16:18,812 --> 00:16:22,148
+Caraibii au pierit după ce omul alb
+
+194
+00:16:22,231 --> 00:16:25,151
+a apărut aici cu arme și boli.
+
+195
+00:17:12,988 --> 00:17:15,032
+Sunt hotărât să-l împușc pe Silver,
+
+196
+00:17:15,115 --> 00:17:16,784
+când se ivește ocazia.
+
+197
+00:17:17,827 --> 00:17:18,827
+Nu poți.
+
+198
+00:17:20,162 --> 00:17:22,248
+Pe hartă sunt niște cuvinte.
+
+199
+00:17:22,331 --> 00:17:25,044
+Chiar lângă iad, sub simbolul unui cazan.
+
+200
+00:17:25,127 --> 00:17:27,003
+În formă de semicerc.
+
+201
+00:17:27,086 --> 00:17:29,921
+Scrise în limba secretă de pe Albatross.
+
+202
+00:17:30,004 --> 00:17:32,590
+<i>Seis Majri A Chrysos.</i>
+
+203
+00:17:32,715 --> 00:17:34,259
+Ăsta e numele unui dans.
+
+204
+00:17:35,468 --> 00:17:38,139
+Și doar Silver îi știe înțelesul?
+
+205
+00:17:39,013 --> 00:17:40,932
+De aia trebuie să-l lăsăm în viață
+deocamdată.
+
+206
+00:17:42,851 --> 00:17:45,896
+- O adevărată ghicitoare.
+- Cât mai e de mers, domnilor?
+
+207
+00:17:45,979 --> 00:17:47,189
+Nu știu, domnule Arrow.
+
+208
+00:17:47,272 --> 00:17:49,941
+Harta căpitanului Flint nu are scară.
+
+209
+00:17:50,024 --> 00:17:51,733
+Ești sigur că mergem în direcția bună?
+
+210
+00:17:53,110 --> 00:17:54,945
+Căpitanul Flint a făcut harta în așa fel
+
+211
+00:17:55,028 --> 00:17:57,364
+încât doar el s-o înțeleagă,
+nimeni altcineva.
+
+212
+00:18:03,787 --> 00:18:05,497
+După busolă, mergem bine.
+
+213
+00:18:13,005 --> 00:18:15,965
+Îl văd, pătratul roșu!
+
+214
+00:18:17,216 --> 00:18:19,218
+Cam cinci kilometri, cred!
+
+215
+00:18:50,165 --> 00:18:51,458
+Căpitane Silver!
+
+216
+00:19:03,469 --> 00:19:05,012
+Orbul Pew.
+
+217
+00:19:08,474 --> 00:19:09,600
+Scripcarul nostru.
+
+218
+00:19:12,478 --> 00:19:15,189
+Îl recunosc după degetul mare care-i
+lipsește la mâna dreaptă.
+
+219
+00:19:22,111 --> 00:19:24,280
+Înjunghiat în gât de căpitanul Flint.
+
+220
+00:19:25,448 --> 00:19:26,824
+Sărmanul Orb Pew.
+
+221
+00:19:28,451 --> 00:19:29,869
+Nici n-a văzut lovitura venind.
+
+222
+00:19:32,038 --> 00:19:35,083
+Flint a luat trei oameni ca să care comoara.
+
+223
+00:19:35,166 --> 00:19:38,670
+Și Jim zice că
+sunt trei triunghiuri cu trei simboluri.
+
+224
+00:19:38,795 --> 00:19:42,424
+Așa că la următoarele două simboluri
+vom găsi,
+
+225
+00:19:42,507 --> 00:19:46,425
+după toate probabilitățile, alți doi
+tovarăși de-ai tăi.
+
+226
+00:19:48,178 --> 00:19:51,932
+Ben Gunn și Black Dog.
+
+227
+00:19:52,015 --> 00:19:57,062
+Uciși de dragul tău căpitan,
+ca să ne arate drumul.
+
+228
+00:19:57,145 --> 00:20:00,065
+Vorbești cu mai mult rost
+decât scuipi, domnule Graham.
+
+229
+00:20:01,316 --> 00:20:02,442
+Pentru prima dată.
+
+230
+00:20:04,194 --> 00:20:05,946
+Arată spre est.
+
+231
+00:20:09,573 --> 00:20:11,450
+Spre Ochiul Verde. Să mergem.
+
+232
+00:20:15,454 --> 00:20:18,708
+<i>Al doilea triunghi. Spre est.</i>
+
+233
+00:20:20,126 --> 00:20:22,086
+<i>OCHIUL VERDE.</i>
+
+234
+00:20:59,705 --> 00:21:01,040
+Căpitane Silver!
+
+235
+00:21:02,458 --> 00:21:03,584
+Prizonier Graham?
+
+236
+00:21:04,752 --> 00:21:09,215
+Mă gândesc...
+la felul în care conduci Hispaniola.
+
+237
+00:21:09,298 --> 00:21:10,925
+Atâta grog pentru echipaj,
+
+238
+00:21:11,008 --> 00:21:13,052
+chiar înainte de a începe călătoria
+anevoioasă
+
+239
+00:21:13,135 --> 00:21:15,887
+de întoarcere în Anglia. Cu comoara la bord!
+
+240
+00:21:15,970 --> 00:21:19,140
+Doar o mică atenție.
+
+241
+00:21:19,223 --> 00:21:23,644
+E datoria căpitanului să-și motiveze
+oamenii.
+
+242
+00:21:24,771 --> 00:21:28,359
+Așa cum e datoria ta să-l protejezi pe
+tânărul Hawkins.
+
+243
+00:21:30,068 --> 00:21:32,487
+Îmi respect înțelegerea făcută cu mama lui.
+
+244
+00:21:32,570 --> 00:21:34,280
+Tu și ifosele tale de onoare.
+
+245
+00:21:36,240 --> 00:21:39,659
+Dar cred că noi doi suntem pe același
+drum aici.
+
+246
+00:21:40,952 --> 00:21:43,914
+Mulțumesc că-mi atragi atenția
+asupra a ce e evident.
+
+247
+00:21:43,997 --> 00:21:45,624
+Vreau să spun că Jim Hawkins
+
+248
+00:21:45,707 --> 00:21:48,752
+ne-a scăpat pe amândoi de ștreang, nu-i așa?
+
+249
+00:21:50,712 --> 00:21:52,422
+Și tu m-ai fi lăsat să atârn.
+
+250
+00:21:53,715 --> 00:21:55,174
+Cum și tu m-ai fi lăsat pe mine.
+
+251
+00:21:56,093 --> 00:21:58,011
+Chiar că suntem pe același drum.
+
+252
+00:21:59,720 --> 00:22:01,973
+Jim m-a salvat pentru că n-are
+încredere în tine
+
+253
+00:22:02,056 --> 00:22:03,349
+și are nevoie de protecția mea.
+
+254
+00:22:05,226 --> 00:22:08,021
+Poate m-a cruțat pe mine pentru că n-are
+încredere în tine
+
+255
+00:22:08,104 --> 00:22:09,438
+și vrea protecția mea.
+
+256
+00:22:11,524 --> 00:22:15,611
+Se pare că Jim Hawkins ne întoarce
+pe unul împotriva celuilalt.
+
+257
+00:22:17,238 --> 00:22:21,075
+Domnule Silver, sugerezi cumva
+să ne aliem, și ce?
+
+258
+00:22:22,534 --> 00:22:27,247
+Să-l torturăm pe tânărul Jim până ne dă
+harta, și apoi să împărțim prada?
+
+259
+00:22:27,330 --> 00:22:29,040
+Nu sugerez absolut nimic.
+
+260
+00:22:30,375 --> 00:22:31,960
+Doar gândesc cu voce tare.
+
+261
+00:22:38,007 --> 00:22:39,259
+Fugi, fugi, fugi!
+
+262
+00:23:05,450 --> 00:23:06,660
+Caraibii.
+
+263
+00:23:33,351 --> 00:23:35,395
+Liniște, Jim, băiete!
+
+264
+00:23:56,790 --> 00:23:58,251
+Repede!
+
+265
+00:23:58,334 --> 00:23:59,752
+Toată lumea adăpostiți-vă!
+
+266
+00:24:06,342 --> 00:24:08,177
+Pe aici!
+
+267
+00:24:14,475 --> 00:24:17,561
+Domnule Arrow, domnule Cameron,
+stați de veghe după caribii ăia!
+
+268
+00:24:17,644 --> 00:24:18,770
+Da, domnule.
+
+269
+00:24:19,520 --> 00:24:21,356
+Ușor, băiete!
+
+270
+00:24:21,439 --> 00:24:23,524
+Domnule Graham, ține-l nemișcat!
+
+271
+00:24:26,569 --> 00:24:27,613
+Nu pot.
+
+272
+00:24:27,696 --> 00:24:29,698
+Jim, băiete, uită-te la mine! Ascultă!
+
+273
+00:24:29,781 --> 00:24:32,242
+Mută-ți gândul de la durere.
+
+274
+00:24:32,325 --> 00:24:33,660
+Bine?
+
+275
+00:24:35,620 --> 00:24:39,123
+Știu trucul ăsta al naturii
+
+276
+00:24:39,206 --> 00:24:42,793
+de la vechiul nostru doctor de pe Albatross,
+
+277
+00:24:43,961 --> 00:24:44,961
+Ben Gunn.
+
+278
+00:24:46,505 --> 00:24:48,215
+Era un vrăjitor...
+
+279
+00:24:49,341 --> 00:24:52,844
+când venea vorba de plante,
+ierburi și flori.
+
+280
+00:24:53,929 --> 00:24:57,349
+M-a învățat că rășina asta de copac
+
+281
+00:25:00,768 --> 00:25:05,022
+curăță rănile de infecții.
+
+282
+00:25:08,818 --> 00:25:10,111
+Bun, Jim, băiete.
+
+283
+00:25:14,657 --> 00:25:15,908
+Gata, asta a fost tot!
+
+284
+00:25:17,952 --> 00:25:20,496
+Credeam că caraibii au dispărut de mult,
+căpitane!
+
+285
+00:25:20,579 --> 00:25:22,207
+Se pare că nu.
+
+286
+00:25:22,290 --> 00:25:25,709
+Și totuși, când a plouat cu săgeți
+peste noi,
+
+287
+00:25:25,792 --> 00:25:29,379
+stăteai netulburat, cu un rânjet pe față!
+
+288
+00:25:29,462 --> 00:25:32,799
+De omul alb
+se tem și îl urăsc, nu de mine.
+
+289
+00:25:32,882 --> 00:25:36,887
+Atunci la următorul atac
+ne vom adăposti în spatele tău.
+
+290
+00:25:36,970 --> 00:25:38,639
+Doar pe Jim îl voi proteja.
+
+291
+00:25:38,722 --> 00:25:41,015
+În capul tău nu e nimic din ce mi-aș dori.
+
+292
+00:25:41,850 --> 00:25:43,894
+Nici în al lui Cameron sau al
+domnului Arrow?
+
+293
+00:25:43,977 --> 00:25:46,312
+Nu e nimic în capul meu, căpitane Silver.
+
+294
+00:25:46,395 --> 00:25:48,147
+Cât mai e de aici, tinere Hawkins?
+
+295
+00:25:49,315 --> 00:25:50,983
+Nu știu, domnule Arrow.
+
+296
+00:25:51,066 --> 00:25:53,819
+- Dar hai, să ieșim din pădure.
+- Departe de caraibi.
+
+297
+00:25:57,865 --> 00:26:00,367
+- Fir-ar să fie!
+- Îmi pare rău, căpitane Silver.
+
+298
+00:26:01,577 --> 00:26:03,787
+Două gloanțe, două pistoale!
+
+299
+00:26:09,292 --> 00:26:10,335
+Hai, te țin eu!
+
+300
+00:26:40,322 --> 00:26:41,531
+Ce e, Jim?
+
+301
+00:26:43,200 --> 00:26:44,701
+Te poți baza pe căpitanul Flint.
+
+302
+00:26:46,661 --> 00:26:47,662
+Ochiul Verde.
+
+303
+00:27:43,674 --> 00:27:45,050
+Black Dog.
+
+304
+00:27:46,718 --> 00:27:48,888
+Șeful de echipaj de pe Albatross.
+
+305
+00:27:48,971 --> 00:27:51,473
+Cercelul lui din aur de la barbari.
+
+306
+00:27:52,683 --> 00:27:54,728
+Arată în direcția sud-sud-vest.
+
+307
+00:27:56,019 --> 00:27:57,062
+Spre Doamna cu Văl.
+
+308
+00:27:59,648 --> 00:28:02,776
+- Acolo îl găsim pe...
+- Ben Gunn.
+
+309
+00:28:02,859 --> 00:28:04,944
+El ne va arăta drumul spre iad.
+
+310
+00:28:06,404 --> 00:28:07,781
+Dacă-mi dați voie o clipită,
+
+311
+00:28:07,864 --> 00:28:10,324
+să-mi iau rămas-bun de la vechiul
+meu tovarăș.
+
+312
+00:28:33,513 --> 00:28:35,474
+Deci, Black Dog...
+
+313
+00:28:38,643 --> 00:28:41,062
+N-ai buzunare la giulgiu, nu?
+
+314
+00:28:51,864 --> 00:28:55,659
+<i>Al treilea triunghi. Spre sud-sud-vest.</i>
+
+315
+00:28:57,369 --> 00:28:58,413
+<i>Doamna cu Văl.</i>
+
+316
+00:28:58,496 --> 00:29:00,331
+DOAMNA CU VĂL
+
+317
+00:29:05,586 --> 00:29:06,586
+Camarazi.
+
+318
+00:29:08,799 --> 00:29:10,424
+M-am gândit.
+
+319
+00:29:10,507 --> 00:29:11,801
+Oare nu toți am făcut asta?
+
+320
+00:29:13,468 --> 00:29:16,847
+Respectăm tratatul nostru de pace,
+
+321
+00:29:16,930 --> 00:29:19,766
+cum ar spune națiunile voastre dezbinate...
+
+322
+00:29:19,849 --> 00:29:22,853
+Dar care ține doar până găsim comoara.
+
+323
+00:29:22,936 --> 00:29:24,855
+Apoi ne vei omorî pe Jim și pe mine
+
+324
+00:29:24,938 --> 00:29:26,272
+cu cele două gloanțe rămase.
+
+325
+00:29:26,397 --> 00:29:29,651
+Fie pe Jim, fie pe tine, domnule Graham.
+
+326
+00:29:29,734 --> 00:29:31,903
+Nu pe amândoi.
+
+327
+00:29:31,986 --> 00:29:33,820
+Cufărul are patru mânere.
+
+328
+00:29:35,572 --> 00:29:37,199
+Dar iată-mă aici.
+
+329
+00:29:37,282 --> 00:29:39,827
+Legat prin jurământ să duc comoara
+
+330
+00:29:39,910 --> 00:29:42,580
+oamenilor curajoși de pe Hispaniola.
+
+331
+00:29:42,663 --> 00:29:49,044
+Sfâșiat între povara rolului de căpitan
+și atașamentul meu față de voi,
+
+332
+00:29:49,127 --> 00:29:53,757
+pentru toate aventurile prin care
+am trecut împreună
+
+333
+00:29:53,840 --> 00:29:55,008
+și prin care vom mai trece.
+
+334
+00:29:55,091 --> 00:29:59,137
+Și cum te putem ajuta
+să ieși din dilema asta chinuitoare?
+
+335
+00:29:59,220 --> 00:30:00,765
+Asta e întrebarea
+
+336
+00:30:00,848 --> 00:30:03,892
+care nu-mi dă pace de ore întregi.
+
+337
+00:30:03,975 --> 00:30:05,477
+Și am răspunsul.
+
+338
+00:30:05,560 --> 00:30:07,684
+Adică să primesc
+mai puțin de jumătate din comoară?
+
+339
+00:30:07,767 --> 00:30:09,853
+Iute ca nisipurile din Kalulah, băiete Jim.
+
+340
+00:30:11,190 --> 00:30:13,568
+Dacă tu și domnul Graham
+
+341
+00:30:13,651 --> 00:30:17,571
+v-ați mulțumi cu partea unui marinar,
+
+342
+00:30:17,654 --> 00:30:21,158
+care e de ajuns să te facă un gentleman,
+
+343
+00:30:21,241 --> 00:30:24,453
+așa cum a fost dorința scumpei tale mame,
+
+344
+00:30:24,536 --> 00:30:27,664
+atunci jur că nimeni nu va fi ucis
+
+345
+00:30:28,707 --> 00:30:30,208
+sau trădat în vreun fel.
+
+346
+00:30:31,835 --> 00:30:32,877
+Tinere Hawkins.
+
+347
+00:30:34,170 --> 00:30:36,256
+Din respect pentru dorința mamei tale,
+
+348
+00:30:36,339 --> 00:30:38,926
+îți cedez o parte din partea mea.
+
+349
+00:30:39,009 --> 00:30:42,011
+Din comoara căpitanului Flint nu vreau decât
+
+350
+00:30:42,094 --> 00:30:43,262
+30 de lire pentru mine.
+
+351
+00:30:44,305 --> 00:30:46,974
+E destul cât să mă întorc acasă,
+
+352
+00:30:47,057 --> 00:30:49,060
+în ținutul mlăștinos din Burton Mere.
+
+353
+00:30:49,143 --> 00:30:53,606
+Unde o voi cere de soție pe Hetty Foster.
+
+354
+00:30:53,689 --> 00:30:56,066
+Și dacă mă acceptă...
+
+355
+00:30:57,234 --> 00:30:59,822
+ne urcăm pe o corabie spre America.
+
+356
+00:30:59,905 --> 00:31:01,948
+Acolo un om își poate munci propriul pământ
+
+357
+00:31:02,031 --> 00:31:05,283
+și-și poate întemeia o familie, liber
+de lorzi hrăpăreți,
+
+358
+00:31:05,366 --> 00:31:07,285
+moșieri și alții asemenea.
+
+359
+00:31:07,368 --> 00:31:09,120
+30 de lire.
+
+360
+00:31:09,203 --> 00:31:11,623
+Și nu mai vreau niciun sfanț în plus,
+căpitane Silver.
+
+361
+00:31:12,790 --> 00:31:14,375
+Îi primești, domnule Arrow.
+
+362
+00:31:15,501 --> 00:31:16,919
+Înaintea tuturor celorlalți.
+
+363
+00:31:27,012 --> 00:31:29,848
+Vom pune mâna pe comoară până la apus.
+
+364
+00:31:32,351 --> 00:31:35,062
+Băiete, ești un navigator destul de bun.
+
+365
+00:31:35,145 --> 00:31:37,356
+Jim Hawkins, țin minte totul.
+
+366
+00:31:38,774 --> 00:31:41,945
+Numai că „a ține minte” nu înseamnă
+„a ști”, nu-i așa?
+
+367
+00:31:44,112 --> 00:31:46,574
+Cu cât mă gândesc mai mult la asta,
+
+368
+00:31:46,657 --> 00:31:51,703
+poate că e ceva
+ce știu mai bine decât tine.
+
+369
+00:31:51,786 --> 00:31:54,163
+Acum mă zăpăcești, căpitane.
+
+370
+00:31:54,246 --> 00:31:56,290
+Nu te lași tu zăpăcit cu una, cu două.
+
+371
+00:31:58,084 --> 00:32:01,337
+Așadar, de ce, deși suntem dușmani
+
+372
+00:32:01,420 --> 00:32:02,965
+încă de la Amiralul Benbow,
+
+373
+00:32:04,423 --> 00:32:07,176
+te-ai luptat atât pentru viața mea?
+
+374
+00:32:12,972 --> 00:32:14,182
+- Domnule Arrow!
+- Ce e?
+
+375
+00:32:14,265 --> 00:32:15,726
+Ce s-a întâmplat? Ce are?
+
+376
+00:32:15,809 --> 00:32:17,352
+Domnule Arrow!
+
+377
+00:32:17,435 --> 00:32:19,146
+Ce ai pățit?
+
+378
+00:32:19,229 --> 00:32:20,313
+Domnule Arrow!
+
+379
+00:32:25,610 --> 00:32:27,654
+- Ai mâncat asta?
+- Da.
+
+380
+00:32:30,740 --> 00:32:32,534
+A mâncat fructul arborelui Manchineel.
+
+381
+00:32:32,617 --> 00:32:33,911
+E otrăvitor.
+
+382
+00:32:33,994 --> 00:32:35,745
+Îți arde stomacul ca lava.
+
+383
+00:32:35,828 --> 00:32:37,871
+Poate dura zile întregi până crapă din
+cauza asta.
+
+384
+00:32:37,954 --> 00:32:39,373
+- Ce putem face?
+- Nimic.
+
+385
+00:32:39,456 --> 00:32:42,251
+- Trebuie să fie ceva.
+- Nu e nimic!
+
+386
+00:32:42,334 --> 00:32:45,004
+Domnul Arrow e un om mort.
+
+387
+00:32:45,087 --> 00:32:48,799
+Nu există vreo plantă care să-i aline
+durerea?
+
+388
+00:32:48,882 --> 00:32:50,926
+Nu, nu există nimic!
+
+389
+00:32:51,009 --> 00:32:52,261
+Asta înseamnă că...?
+
+390
+00:32:54,138 --> 00:32:55,722
+Nu, nu...
+
+391
+00:32:55,805 --> 00:32:57,724
+Doamne.
+
+392
+00:33:02,061 --> 00:33:05,189
+Prinde-mă de mână. Sunt lângă tine.
+
+393
+00:33:08,067 --> 00:33:09,736
+- Haide.
+- Fă-o.
+
+394
+00:33:11,362 --> 00:33:12,405
+Trage.
+
+395
+00:33:12,488 --> 00:33:14,991
+Te rog, fă-o.
+
+396
+00:33:15,074 --> 00:33:16,200
+Trage!
+
+397
+00:33:18,744 --> 00:33:20,996
+- Trage!
+- Te rog!
+
+398
+00:33:24,458 --> 00:33:25,500
+Nu.
+
+399
+00:33:27,294 --> 00:33:28,629
+Silver.
+
+400
+00:33:28,712 --> 00:33:31,131
+Dă-mi pistolul, o fac eu!
+
+401
+00:33:31,214 --> 00:33:33,341
+Ce-i cu voi? Omul ăsta are dureri!
+
+402
+00:34:14,380 --> 00:34:17,467
+Ai făcut ce era drept, și corect.
+
+403
+00:34:19,552 --> 00:34:21,095
+N-am mai ucis pe nimeni până acum.
+
+404
+00:34:24,098 --> 00:34:25,851
+Ești foarte curajos, Lachlan.
+
+405
+00:34:25,934 --> 00:34:27,726
+Domnilor, nu trebuie să...
+
+406
+00:34:31,271 --> 00:34:34,066
+Insula asta blestemată, ne va da comoara
+pe care o ascunde!
+
+407
+00:34:34,149 --> 00:34:36,860
+Și, zău așa, o luăm, iar 30... Nu.
+
+408
+00:34:38,320 --> 00:34:40,948
+100 de lire merg la domnișoara
+Hetty Foster...
+
+409
+00:34:42,117 --> 00:34:43,575
+din parohia Burton Mere.
+
+410
+00:34:45,077 --> 00:34:46,829
+Altfel merităm să fim blestemați.
+
+411
+00:35:05,763 --> 00:35:09,225
+Fără domnul Arrow suntem trei contra unu.
+
+412
+00:35:09,308 --> 00:35:13,687
+El are ultima armă de foc
+și e puternic ca un taur de Galloway.
+
+413
+00:35:13,770 --> 00:35:16,315
+Deja flutură un cuțit, și mai poartă
+altele la el.
+
+414
+00:35:16,398 --> 00:35:17,607
+Și unul în cârjă.
+
+415
+00:35:18,567 --> 00:35:21,570
+Cu un pistol la tâmplă
+o să ne spună ce-nseamnă cuvintele alea.
+
+416
+00:35:21,695 --> 00:35:23,113
+Mai degrabă moare.
+
+417
+00:35:23,196 --> 00:35:24,447
+Camarazi!
+
+418
+00:35:25,866 --> 00:35:27,785
+Vă îngrijorează ceva?
+
+419
+00:35:27,868 --> 00:35:30,287
+Tu pari să fii cel îngrijorat aici,
+domnule Silver.
+
+420
+00:35:30,370 --> 00:35:32,080
+Da.
+
+421
+00:35:32,163 --> 00:35:33,998
+Sunt îngrijorat, domnule Graham.
+
+422
+00:35:35,165 --> 00:35:36,918
+Cu cât ne apropiem mai mult de comoară,
+
+423
+00:35:37,001 --> 00:35:39,837
+cu atât devin mai îngrijorat.
+
+424
+00:35:39,920 --> 00:35:42,298
+Mă gândesc doar la moartea mamei lui Jim.
+
+425
+00:35:42,381 --> 00:35:45,718
+Dacă n-ai fost tu, atunci a fost cineva
+din echipajul tău.
+
+426
+00:35:45,801 --> 00:35:47,845
+Ăia sunt prea încețoșați la minte.
+
+427
+00:35:48,888 --> 00:35:51,265
+Niciunul nu gândește atât de limpede
+
+428
+00:35:51,348 --> 00:35:53,725
+încât să omoare o pisică pentru a
+face rost de otravă
+
+429
+00:35:53,850 --> 00:35:55,895
+ca s-o ucidă pe mama lui Jim.
+
+430
+00:35:56,978 --> 00:35:59,147
+Mintea ta e destul de limpede pentru asta.
+
+431
+00:35:59,230 --> 00:36:00,565
+Mulțumesc, domnule Graham.
+
+432
+00:36:03,067 --> 00:36:04,195
+O întrebare, Jim.
+
+433
+00:36:05,194 --> 00:36:07,197
+Când ai găsit-o pe mama ta,
+
+434
+00:36:07,280 --> 00:36:09,200
+era ușa cabinei voastre forțată?
+
+435
+00:36:11,451 --> 00:36:13,121
+Nu.
+
+436
+00:36:13,204 --> 00:36:15,497
+A murit din pricina otrăvirii cu arsen.
+
+437
+00:36:15,580 --> 00:36:18,124
+Cum o fi ajuns arsenul în trupul ei?
+
+438
+00:36:19,917 --> 00:36:21,293
+Erau două pahare acolo.
+
+439
+00:36:24,922 --> 00:36:26,048
+Două pahare?
+
+440
+00:36:27,090 --> 00:36:28,592
+Ești sigur?
+
+441
+00:36:28,675 --> 00:36:32,763
+Jim Hawkins ține minte totul.
+
+442
+00:36:34,222 --> 00:36:38,060
+Ea deschide ușa, bea un pahar cu cineva.
+
+443
+00:36:38,143 --> 00:36:40,229
+Trebuie să fie cineva în care are încredere.
+
+444
+00:36:40,312 --> 00:36:42,605
+Și dacă ăla nu erai tu, Jim,
+
+445
+00:36:42,688 --> 00:36:44,148
+atunci cine?
+
+446
+00:36:45,191 --> 00:36:48,236
+În ce alt bărbat de pe Hispaniola
+
+447
+00:36:48,319 --> 00:36:50,488
+mai avea încredere mama ta ucisă?
+
+448
+00:36:55,201 --> 00:36:56,327
+N-am fost eu!
+
+449
+00:36:57,828 --> 00:36:59,205
+Jim, eu n-am...
+
+450
+00:37:00,498 --> 00:37:02,541
+Jim, băiete, împușcă-l pe omul ăsta!
+
+451
+00:37:05,961 --> 00:37:08,046
+Cum îndrăznești! N-am fost eu.
+
+452
+00:37:09,297 --> 00:37:10,883
+N-ai niciun drept.
+
+453
+00:37:10,966 --> 00:37:13,051
+Am iubit-o pe Bess, iar acum e moartă.
+
+454
+00:37:15,053 --> 00:37:16,513
+Nu știu care dintre voi a ucis-o!
+
+455
+00:37:17,681 --> 00:37:19,724
+Dar cufărul are patru mânere.
+
+456
+00:37:23,520 --> 00:37:27,356
+Niciun cuvânt despre asta
+până nu avem comoara.
+
+457
+00:37:34,113 --> 00:37:36,657
+Doamna cu Văl. Unde zace Ben Gunn.
+
+458
+00:38:18,655 --> 00:38:20,115
+Doamna cu Văl.
+
+459
+00:38:21,366 --> 00:38:22,366
+Am găsit-o.
+
+460
+00:38:24,578 --> 00:38:25,578
+Da, Jim!
+
+461
+00:38:31,877 --> 00:38:33,170
+- Ce e?
+- Ar trebui să fie aici.
+
+462
+00:38:33,253 --> 00:38:34,670
+Ben Gunn, ar trebui să fie aici.
+
+463
+00:38:35,588 --> 00:38:37,256
+Trebuie să ne arate drumul spre iad!
+
+464
+00:38:37,339 --> 00:38:40,176
+- Unde e Ben Gunn?
+- Suntem la locul potrivit?
+
+465
+00:38:40,259 --> 00:38:41,802
+Doamna cu Văl, aici trebuie să fie!
+
+466
+00:38:43,721 --> 00:38:44,764
+Și acum ce facem?
+
+467
+00:38:46,474 --> 00:38:47,600
+Fără niciun indiciu...
+
+468
+00:38:55,941 --> 00:38:58,318
+Niciun semn pe piatră? Ceva de descifrat?
+
+469
+00:39:11,122 --> 00:39:12,248
+Acolo sus!
+
+470
+00:39:47,323 --> 00:39:52,495
+<i>Trei simboluri. Semiluna, focul,</i>
+
+471
+00:39:52,578 --> 00:39:53,955
+<i>cazanul diavolului.</i>
+
+472
+00:39:54,038 --> 00:39:55,581
+CAZANUL DIAVOLULUI
+
+473
+00:39:59,127 --> 00:40:00,378
+Căpitane Silver.
+
+474
+00:40:07,384 --> 00:40:09,469
+Pe aici, camarazi. Căutăm un cazan.
+
+475
+00:40:26,570 --> 00:40:27,612
+Cazanul diavolului.
+
+476
+00:40:43,794 --> 00:40:44,795
+Aici e?
+
+477
+00:40:48,674 --> 00:40:51,718
+Aici? Imposibil.
+
+478
+00:40:51,801 --> 00:40:53,011
+E stâncă masivă.
+
+479
+00:40:54,137 --> 00:40:56,515
+Ba e posibil! Fiți atenți!
+
+480
+00:40:56,598 --> 00:40:58,474
+Domnule Silver: toc, hârtie, cerneală!
+
+481
+00:41:01,686 --> 00:41:03,104
+Piesa care lipsea din puzzle.
+
+482
+00:41:13,822 --> 00:41:16,450
+Lucrul pe care ne sprijinim aici, domnilor,
+
+483
+00:41:18,327 --> 00:41:21,664
+e cazanul. Semiluna îndreptată în sus
+
+484
+00:41:21,747 --> 00:41:23,874
+formează o linie cu vulcanul de dincolo.
+
+485
+00:41:25,584 --> 00:41:28,838
+Cazanul din iad. Unde zace comoara?
+
+486
+00:41:28,921 --> 00:41:30,297
+Atunci ăsta e iadul.
+
+487
+00:41:31,340 --> 00:41:32,424
+Aici unde stăm noi.
+
+488
+00:41:32,507 --> 00:41:34,551
+Și unde naiba e îngropată comoara?
+
+489
+00:41:38,179 --> 00:41:39,597
+Mai lipsește ceva.
+
+490
+00:41:41,891 --> 00:41:43,059
+Încă un lucru?
+
+491
+00:41:49,774 --> 00:41:51,067
+Patru lucruri.
+
+492
+00:41:52,443 --> 00:41:53,527
+Cuvinte.
+
+493
+00:41:58,492 --> 00:42:00,701
+Transcrise de căpitanul Flint în iad.
+
+494
+00:42:00,784 --> 00:42:04,955
+<i>Seis Majri A Chrysos.</i>
+
+495
+00:42:09,167 --> 00:42:10,502
+Jim Hawkins...
+
+496
+00:42:11,378 --> 00:42:13,922
+Ești viclean ca o gărgăriță în pesmet.
+
+497
+00:42:14,005 --> 00:42:17,509
+De-aia era viața bătrânului Long John
+atât de importantă pentru tine?
+
+498
+00:42:20,011 --> 00:42:23,222
+Aveai nevoie de mine exact așa cum
+aveam și eu de tine.
+
+499
+00:42:25,349 --> 00:42:28,477
+Dansul pe care l-am învățat de la
+Billy Bones,
+
+500
+00:42:29,270 --> 00:42:32,813
+și pe care căpitanul Flint ți l-a arătat
+ție, și întregului echipaj de pe Albatross.
+
+501
+00:42:34,358 --> 00:42:35,901
+<i>Seis Majri A Chrysos.</i>
+
+502
+00:42:39,530 --> 00:42:40,823
+Ce înseamnă asta?
+
+503
+00:42:42,908 --> 00:42:45,118
+Șase pași până la aur.
+
+504
+00:43:14,271 --> 00:43:16,023
+Șase pași până la aur.
+
+505
+00:43:25,699 --> 00:43:29,537
+Urma asta de pas a cioplit-o
+Flint în piatră.
+
+506
+00:43:29,620 --> 00:43:31,579
+E punctul de plecare al dansului.
+
+507
+00:43:43,716 --> 00:43:44,716
+Haide, Jim!
+
+508
+00:43:45,843 --> 00:43:48,679
+Unu. Doi.
+
+509
+00:43:49,847 --> 00:43:50,973
+Trei.
+
+510
+00:43:53,933 --> 00:43:55,894
+Patru. Cinci.
+
+511
+00:43:57,228 --> 00:43:58,228
+Șase.
+
+512
+00:44:55,326 --> 00:44:56,786
+Săpați mai departe!
+
+513
+00:45:15,178 --> 00:45:16,638
+Da!
+
+514
+00:45:17,472 --> 00:45:20,517
+Avem comoara!
+
+515
+00:45:25,731 --> 00:45:27,398
+Uitați-vă la asta!
+
+516
+00:45:27,481 --> 00:45:30,653
+Ăsta nu e doar un cufăr cu aur și argint.
+
+517
+00:45:30,736 --> 00:45:34,489
+Cufărul ăsta e plin de mituri și amintiri.
+
+518
+00:45:34,572 --> 00:45:36,282
+Priviți!
+
+519
+00:45:36,365 --> 00:45:37,825
+Perlele Negre din Siracuza,
+
+520
+00:45:37,908 --> 00:45:40,578
+destinate chiar reginei Abisiniei!
+
+521
+00:45:40,661 --> 00:45:43,831
+Le-am luat genovezilor toată încărcătura!
+
+522
+00:45:43,914 --> 00:45:47,208
+Un sceptru de aur din templul incaș!
+
+523
+00:45:47,333 --> 00:45:50,211
+Ludovici de aur. Aur curat!
+
+524
+00:45:52,464 --> 00:45:56,678
+1.000 de dubloni! De pe o corabie capturată.
+
+525
+00:45:56,761 --> 00:45:59,681
+Ce bătălie grozavă a mai fost și aia!
+
+526
+00:45:59,764 --> 00:46:02,516
+Rubine, diamante, safire
+
+527
+00:46:02,599 --> 00:46:07,062
+de la cadânele Marelui Mogul.
+
+528
+00:46:07,145 --> 00:46:08,145
+Hei!
+
+529
+00:46:09,146 --> 00:46:12,149
+Voi lua Hispaniola înapoi
+și vei fi executat ca răzvrătit.
+
+530
+00:46:12,232 --> 00:46:15,528
+- Nu trage!
+- M-a transformat într-un laș.
+
+531
+00:46:15,611 --> 00:46:19,239
+Va plăti pentru faptele lui.
+Îți promit asta!
+
+532
+00:46:19,364 --> 00:46:22,493
+Dar te rog, gândește-te! Patru
+mânere pentru patru oameni.
+
+533
+00:46:22,576 --> 00:46:24,161
+Avem nevoie de el pentru cufăr.
+
+534
+00:46:24,244 --> 00:46:26,539
+Ca să-l cărăm până la corabia lui și la
+echipajul lui?
+
+535
+00:46:26,622 --> 00:46:28,165
+Pe care o vom recuceri!
+
+536
+00:46:28,248 --> 00:46:30,667
+Cu domnul Silver ca prizonier și cu comoara,
+
+537
+00:46:30,750 --> 00:46:32,168
+putem negocia cu ei!
+
+538
+00:46:32,251 --> 00:46:34,337
+Îi voi face să se răzgândească.
+
+539
+00:46:34,420 --> 00:46:35,630
+Uită-te la mine, Lachlan!
+
+540
+00:46:36,422 --> 00:46:37,717
+Am un dar.
+
+541
+00:46:37,800 --> 00:46:39,800
+Pot convinge oamenii de orice.
+
+542
+00:46:43,137 --> 00:46:44,222
+Uită-te la mine!
+
+543
+00:46:45,264 --> 00:46:47,433
+Îți promit. Dă-mi pistolul.
+
+544
+00:46:49,852 --> 00:46:51,103
+Mulțumesc.
+
+545
+00:46:51,814 --> 00:46:52,979
+Ăsta era deci planul?
+
+546
+00:46:53,688 --> 00:46:55,983
+Mai întâi mă ademenești cu vorbe
+despre frăție,
+
+547
+00:46:56,066 --> 00:46:58,527
+iar apoi iei ceea ce-i al meu pe drept!
+
+548
+00:46:59,778 --> 00:47:03,157
+E bine că domnul Arrow nu mai poate
+vedea asta, Jim.
+
+549
+00:47:03,240 --> 00:47:05,992
+Sau Billy Bones. Sau mama ta!
+
+550
+00:47:07,953 --> 00:47:09,454
+Vei avea parte de un proces corect.
+
+551
+00:47:11,414 --> 00:47:12,707
+Bun.
+
+552
+00:47:13,750 --> 00:47:15,836
+Domnule Silver, Jim...
+
+553
+00:47:16,877 --> 00:47:18,128
+Voi mergeți în față.
+
+554
+00:47:19,463 --> 00:47:22,675
+Eu și domnul Cameron mergem în spate.
+
+555
+00:47:24,385 --> 00:47:26,762
+Domnule Silver, acum ești prizonierul
+nostru!
+
+556
+00:47:30,849 --> 00:47:34,395
+N-am fost niciodată altceva, domnule Graham.
+
+557
+00:47:38,064 --> 00:47:40,942
+La trei, domnilor. Unu, doi, trei!
+
+558
+00:47:49,242 --> 00:47:50,242
+Caraibii...
+
+559
+00:48:08,068 --> 00:48:13,168
+Traducerea și adaptarea: Theo
+
+
+560
+0:48:14,000 --> 0:48:19,000
+Subtitrare descarcata de pe
+www.RegieLive.ro
+Portalul Studentesc Nr. 1 in Romania
